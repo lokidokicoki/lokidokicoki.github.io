@@ -60,3 +60,5 @@ See [here for deities](/magic-and-religion)
 ![Scorching Sun](/assets/scorched-suns.png) Scorching Sun
 
 ![Broken Arrow](/assets/broken-arrow-banner.png) Broken Arrow
+
+![Voice of the Storm](/assets/voice-of-the-storm-banner.png) Voice of the Storm
