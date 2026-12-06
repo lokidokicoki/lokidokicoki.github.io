@@ -1,0 +1,8 @@
+{%- comment -%}
+  A region's sketch map: a toned copy on the page, the original photo on
+  click. Uses map and map_display from the page's front matter.
+{%- endcomment -%}
+<figure class="page-figure">
+<a href="{{ page.map | relative_url }}" title="View the original map"><img src="{{ page.map_display | relative_url }}" alt="Hand-drawn map of {{ page.title }}"></a>
+<figcaption>{{ page.title }}, from "A traveller's diary by Grundel Hammerkin". Select the map to see the original.</figcaption>
+</figure>

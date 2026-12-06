@@ -1,30 +1,23 @@
 ---
-layout: page
+layout: region
 title: Skor'Dash Scrub
 summary: West coast country, inhabited by the Ur'Ku and Khob'Linn
 continent: spin
 order: 3
 card_image: /assets/region-skordash-scrub.jpg
+settled: "-4000HE, when the Furistaz separated after their war"
+inhabitants: "[Ur'Ku](/races/urku) and [Khob'Linn](/races/khoblinn)"
+north: "The [Kal^verthian Forest](/geography/kalverthian-forest)"
+east: "[Tandive](/geography/tandive)"
+south: "[M!tep Desert](/geography/mtep-desert)"
+west: "The Bli'Karur Ocean"
+map: /assets/skordash-scrub-region.jpg
+map_display: /assets/map-skordash-scrub.jpg
 ---
 
-The Skor'Dash Scrub - taken from "A traveller's diary by Grundel Hammerkin"
+A hodgepodge of clans with no clear leader. Khob'Linn are servants to the Ur'Ku, either in their clans or separate hamlets. A clan leader's enclave is marked by a cluster of small holdings within a palisade wall.
 
-![Skor'Dash Scrub](/assets/skordash-scrub-region.jpg)
-
-## Summary
-
-- History: settled in -4000HE, when the Furistaz separated after their war
-- Inhabitants: [Ur'Ku](/races/urku) and [Khob'Linn](/races/khoblinn)
-- A hodgepodge of clans with no clear leader. Khob'Linn are servants to the
-  Ur'Ku, either in their clans or separate hamlets. A clan leader's enclave is
-  marked by a cluster of small holdings within a palisade wall.
-
-### Location
-
-- To the north; the [Kal^verthian Forest](/geography/kalverthian-forest)
-- To the south; [M!tep Desert](/geography/mtep-desert)
-- To the east; [Tandive](/geography/tandive)
-- To the west; The Bli'Karur Ocean
+{% include region-map.html %}
 
 ## Places of note
 

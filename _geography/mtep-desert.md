@@ -1,35 +1,27 @@
 ---
-layout: page
+layout: region
 title: M!tep Desert
 summary: Large desert located in the west of the Spinward Marches
 continent: spin
 order: 7
 card_image: /assets/region-mtep-desert.jpg
+settled: "-4000HE, when the Furistaz separated after their war"
+inhabitants: "[Drache!zin](/races/drachezin) and Drache"
+north: "[Tandive](/geography/tandive) and the [Skor'Dash Scrub](/geography/skordash-scrub)"
+east: "[Le'She Scrub](/geography/leshe-scrub)"
+south: "[Mro'Gabtak Belt](/geography/mrogabtak-belt)"
+west: "The Bli'Karur Ocean"
+map: /assets/mtep-desert-full.jpg
+map_display: /assets/map-mtep-desert.jpg
 ---
 
-The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"
+Endless dunes and sun-baked rock, scattered with oases and Drache!holts (major cities).
 
-![M!tep Desert](/assets/mtep-desert-full.jpg)
+There are few roads in the desert; those that exist link the Drache!holts together and provide access to the North and South.
 
-## Summary
+{% include region-map.html %}
 
-- History: settled in -4000HE, when the Furistaz separated after their war
-- Inhabitants: [Drache!zin](/races/drachezin) and Drache
-- Description: endless dunes and sun-baked rock, scattered with oases and
-  Drache!holts (major cities)
-- There are few roads in the desert; those that exist link the Drache!holts
-  together and provide access to the North and South.
-
-### Location
-
-- To the north; [Tandive](/geography/tandive) and the
-  [Skor'Dash Scrub](/geography/skordash-scrub)
-- To the south; [Mro'Gabtak Belt](/geography/mrogabtak-belt)
-- To the east; [Le'She Scrub](/geography/leshe-scrub)
-- To the west; The Bli'Karur Ocean
-
-## Places of note:
-
+## Places of note
 ### Faf!nyr
 
 - Central, run by blue/brass

@@ -37,6 +37,7 @@ plugins:
   - jekyll-feed
   - jekyll-remote-theme
   - jekyll-relative-links
+  - jekyll-redirect-from
 
 minima:
   skin: dark

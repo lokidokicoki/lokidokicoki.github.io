@@ -1,33 +1,23 @@
 ---
-layout: page
+layout: region
 title: Be^lash
 summary: East coast country, inhabited by the ^Truar
 continent: spin
 order: 6
 card_image: /assets/region-belash.jpg
+settled: "-3890HE"
+inhabitants: "[Silva^tru](/races/truar)"
+north: "A dense deciduous wood leading into the [Kal^verthian Forest](/geography/kalverthian-forest)"
+east: "The Strandish Ocean. The K^ren River (in Common, Kiren River) empties into the ocean via the Ry^leh Delta, a web of rivers and islets"
+south: "The [Zr^nbel Mountains](/geography/zrinbel-steps) (Urman: The Razorback)"
+west: "The K^ren River runs through the [Hylurian Empire](/geography/hyluria)"
+map: /assets/belash-region.jpg
+map_display: /assets/map-belash.jpg
 ---
 
-Be^lash - taken from "A traveller's diary by Grundel Hammerkin"
+Rolling green hills and fallow meadows, spring flowers and stands of fruit trees. A soft, green and gentle land, at least when it isn't raining.
 
-![Be^lash](/assets/belash-region.jpg)
-
-## Summary
-
-- History: settled in -3890HE
-- Principal inhabitants: [Silva^tru](/races/truar)
-- Description: rolling green hills and fallow meadows, spring flowers and stands
-  of fruit trees. A soft, green and gentle land, at least when it isn't raining.
-
-### Location
-
-- To the north: a dense deciduous wood leading into the
-  [Kal^verthian Forest](/geography/kalverthian-forest).
-- To the south: the [Zr^nbel Mountains](/geography/zrinbel-steps) (Urman: The
-  Razorback).
-- To the east: the Strandish Ocean. The K^ren River (in Common, Kiren River)
-  empties into the ocean via the Ry^leh Delta, a web of rivers and islets.
-- To the west: the K^ren River runs through the
-  [Hylurian Empire](/geography/hyluria).
+{% include region-map.html %}
 
 ## Places of note
 

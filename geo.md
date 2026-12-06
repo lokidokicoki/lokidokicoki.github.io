@@ -29,7 +29,9 @@ Across the Strandish Ocean, beyond the broken Steps. Little is known of them.
 {% assign rip = regions | where: "continent", "rip" %}
 {% include link-cards.html items=rip %}
 
-## The Polar Wastes
+## The Far Reaches
+
+The polar ice, and an island far across the Bli'Karur Ocean.
 
 {% assign polar = regions | where: "continent", "other" %}
 {% include link-cards.html items=polar %}
