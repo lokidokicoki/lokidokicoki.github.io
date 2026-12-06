@@ -70,7 +70,8 @@ A crossroads stop leading to the Le'She Scrub and Be^lash
 
 ### Y!lem:
 
-A crossroads stop leading to Tandive and
+A crossroads stop where the roads to Tandive, the M!tep Desert, Gro!ert and the
+Imperial City meet.
 
 ## Features:
 
