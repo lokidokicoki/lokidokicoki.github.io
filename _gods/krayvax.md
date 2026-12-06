@@ -23,5 +23,5 @@ A war banner displaying the Fist of KrayVax
 
 ## Gifts
 
-Ah, the trill of battle, being able to deliver that blow peerlessly, who cares
+Ah, the thrill of battle, being able to deliver that blow peerlessly, who cares
 if you might get hit?

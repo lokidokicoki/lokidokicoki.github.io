@@ -20,8 +20,8 @@ Total population \~10,000
 
 ## Layout
 
-- The Ochre Talon, a modest tavern run by a copper drachezin (Mislar)
-- Verdigris Vermin, complete dive of a inn run by a green drachzin (Yasil),
+- The Ochre Talon, a modest tavern run by a copper drache!zin (Mislar)
+- Verdigris Vermin, complete dive of an inn run by a green drache!zin (Yasil),
   frequented by the Ur'ku and Khob'linn
 
 ## Leadership

@@ -35,7 +35,7 @@ road separates the inner fortress and wards from the outer wards and the walls.
 The entrances into the city are through arches in the walls. The walls
 themselves are much thicker than those of the Imperial City. The hub-bub of a
 lively city rolls over you. Less busy than the Imperial City. The city guard
-here are more heavily armed and armoured that in the Imperial City.
+here are more heavily armed and armoured than in the Imperial City.
 
 Above all the noise you hear a cry of 'Kebab on a stick, rabbit rissoles in a
 bun, honest meat patties!' Thin man, with a tray of mystery delights round his
@@ -46,10 +46,13 @@ selling meself short!"
 
 Mainly housing, small shops selling food and essentials. People who live here
 work in the larger shops or outside in the farms attached to the city. Small
-temples to the Six The Inner wards Only slightly different to the outer wards,
-more shops and street markets, and a medium temple to the dedicated Six exists
-in each. None of the shops sell "high" magic items; all but very rare items can
-be found.
+temples to the Six.
+
+### The Inner wards
+
+Only slightly different to the outer wards, more shops and street markets, and a
+medium temple to the dedicated Six exists in each. None of the shops sell "high"
+magic items; all but very rare items can be found.
 
 ### The Fortress
 
@@ -63,9 +66,11 @@ hexagonal table dominates the hall.
 Baron Felix Harkin, Praetor Jeremiah Torquill and Andraste Casilltenirra are
 seated at the table discussing the affairs of the day.
 
-Baron Felix Harkin: mid 40's powerful build, 6'4" warrior diplomat, carousing
-Praetor Jeremiah Torquill: late 70's wheezy, intelligent but sometimes slow on
-the uptake Andraste Casilltenirra: 210, aloof but pleasant, quiet.
+- Baron Felix Harkin: mid 40's, powerful build, 6'4", warrior diplomat,
+  carousing
+- Praetor Jeremiah Torquill: late 70's, wheezy, intelligent but sometimes slow
+  on the uptake
+- Andraste Casilltenirra: 210, aloof but pleasant, quiet
 
 ## Map
 

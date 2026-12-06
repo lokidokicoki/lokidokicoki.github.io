@@ -9,7 +9,7 @@ summary: Currencies and exchange rates
 | Coin     | Urman  | ^Truar | Ur'Ku & Khob'Linn | Drache!zin | Zwergar   |
 | -------- | ------ | ------ | ----------------- | ---------- | --------- |
 | Copper   | bit    | shrin  | kup               | szi        | kupfer    |
-| Sliver   | piece  | argen  | klat              | dre        | silber    |
+| Silver   | piece  | argen  | klat              | dre        | silber    |
 | Gold     | coin   | ar^u   | g'rin             | k!leh      | gultha    |
 | Electrum | shield | eth^re | v'ro              | shi!kat    | platte    |
 | Platinum | crown  | paras  | gre'hal           | zri!       | Weissgelt |

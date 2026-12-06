@@ -14,7 +14,7 @@ The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"
 - History: settled in ??? HE
 - Inhabitants: [Drache!zin](/races/drachezin) and Drache
 - Description: Morocco/Sahara, scattered oases and Drache!holts (major cities)
-- There are few roads in the desert; those that exists, link the Drache!holts
+- There are few roads in the desert; those that exist link the Drache!holts
   together and provide access to the North and South.
 
 ### Location
@@ -30,7 +30,7 @@ The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"
 ### Faf!nyr
 
 - Central, run by blue/brass
-- Most commonly visted drache!holt as it lies at at the crossroads leading to
+- Most commonly visited drache!holt as it lies at the crossroads leading to
   Charn to north, Tsz!kany to the east, The Mro'Gabtak Belt to the south and
   Sh!dan to the west.
 
@@ -71,7 +71,7 @@ clean water in the region.
 
 ### Gr!pen Moor
 
-A remanent of the Great Scourge, an area of desert known as the Shadowfall, a
+A remnant of the Great Scourge, an area of desert known as the Shadowfall, a
 large blackened plain of glassed sand. Nothing lives here, nothing magical works
 here….
 

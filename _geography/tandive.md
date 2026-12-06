@@ -11,8 +11,8 @@ Tandive - taken from "A traveller's diary by Grundel Hammerkin"
 
 ## Summary
 
-- History: settled in -34HE, originally part of the Hylurian Empire before
-  gaining independence in 212HE
+- History: settled in -434HE. Fought for independence from the Hylurian Empire
+  from 200HE, becoming a satellite state of the Empire in 212HE
 - Inhabitants: [Urman](/races/urman)
 - Description: green and pleasant land. Farm land, the bread basket of the Spin.
   Dotted with little villages and even fewer small market towns with attached
@@ -30,7 +30,7 @@ Tandive - taken from "A traveller's diary by Grundel Hammerkin"
 ### Fairhaven
 
 One of the bigger settlements in Tandive. Mainly farmers, with the exception of
-two docks on the River Kiren,
+two docks on the River Kiren:
 
 - a blacksmiths with adjoining stables,
 - a Temple to Rakshi,

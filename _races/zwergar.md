@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Zwergar
-summary: Stocky mountain/hill dweller. Know for gifted metal work
+summary: Stocky mountain/hill dweller. Known for gifted metal work
 d5e: Dwarves
 ---
 
@@ -9,11 +9,11 @@ d5e: Dwarves
 workers of stone and metal"</em>
 
 \-- Taken from "The Races of the Spinward Marches" by Scholar Av^urel Lor^kas,
--13HE.
+\-13HE.
 
 The Zwergar (or 'Dwarves' in Common) are gifted artificers and builders of
-legend. They reside under the mountainous northern Shirak Wastes and souther
-Darak Wastes, behind the Osbsidanes Gata. From here they have ventured forth as
+legend. They reside under the mountainous northern Shirak Wastes and southern
+Darak Wastes, behind the Obsidanes Gata. From here they have ventured forth as
 tramp artificers, merchants of material and skill.
 
 The Obsidanes Gata
