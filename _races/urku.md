@@ -54,3 +54,7 @@ See [here for deities](/magic-and-religion)
 ![Bloodied Claw](/assets/bloodied-claw.png) Bloodied Claw
 
 ![Sons of Feh'Kir](/assets/sons-of-fehkir.png) Sons of Feh'Kir
+
+![Jackal's Paw](/assets/jackals-paw.png) Jackal's Paw
+
+![Scorching Sun](/assets/scorched-suns.png) Scorching Sun
