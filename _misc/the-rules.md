@@ -12,7 +12,7 @@ card_image: /assets/misc-rules.jpg
 <figcaption>A tense round of Finger-or-Toe.</figcaption>
 </figure>
 
-Excerpt from Tynlwurm the Iron Scaled's memoir
+Excerpt from Tynluwurm the Iron-Scaled's memoir
 
 **Wot yu neid to plae**
 
