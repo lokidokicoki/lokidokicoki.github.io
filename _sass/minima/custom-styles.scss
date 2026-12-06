@@ -1,0 +1,68 @@
+// Self-hosted fonts (SIL Open Font License, see assets/fonts/OFL-*.txt).
+
+@font-face {
+  font-family: "Cinzel";
+  src: url("/assets/fonts/cinzel-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cinzel";
+  src: url("/assets/fonts/cinzel-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alegreya";
+  src: url("/assets/fonts/alegreya-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alegreya";
+  src: url("/assets/fonts/alegreya-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alegreya";
+  src: url("/assets/fonts/alegreya-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alegreya";
+  src: url("/assets/fonts/alegreya-700-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+// Headings and titles in Cinzel.
+h1, h2, h3, h4, h5, h6,
+.site-title,
+.post-title,
+.page-heading,
+.post-list-heading {
+  font-family: "Cinzel", Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+.site-title {
+  font-weight: 700;
+}
+
+// A gold rule across the top of the page, like a book's headband.
+.site-header {
+  border-top: 5px solid $site-title-color;
+}
