@@ -47,7 +47,7 @@ See [here for deities](/magic-and-religion)
 
 ![Whispering Eye](/assets/whispering-eye.png) The Whispering Eye
 
-![Razor Fang](/assets/razor-fang.png) Razor Fang
+![Razor Fang](/assets/razor-fang-banner.png) Razor Fang
 
 ![Hounds of Sto'Vo'Kor](/assets/hounds-of-stovokor.png) Hounds of Sto'Vo'Kor
 
