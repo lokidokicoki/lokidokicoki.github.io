@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Hyluria</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d08a"/>
+      <stop offset="0.5" stop-color="#d4ad62"/>
+      <stop offset="1" stop-color="#9c7a38"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="12" fill="#1c1814" stroke="url(#gold)" stroke-width="2"/>
+  <rect x="5" y="5" width="54" height="54" rx="9" fill="none" stroke="#c9a45c" stroke-opacity="0.45" stroke-width="0.75"/>
+  <g transform="translate(32 32) scale(0.82) translate(-32 -32)">
+    <path d="M10,11 H29 V13 Q24,13.5 24,17 V29 H40 V17 Q40,13.5 35,13 V11 H54 V13 Q49,13.5 49,17 V47 Q49,50.5 54,51 V53 H35 V51 Q40,50.5 40,47 V34 H24 V47 Q24,50.5 29,51 V53 H10 V51 Q15,50.5 15,47 V17 Q15,13.5 10,13 Z" fill="url(#gold)" stroke="#6b5226" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
+</svg>
