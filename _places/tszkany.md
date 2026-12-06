@@ -5,6 +5,11 @@ summary:
   Eastern drache!holt in the M!tep Desert. Run by black and silver Drache.
 ---
 
+<figure class="page-banner">
+<img src="{{ '/assets/tszkany.jpg' | relative_url }}" alt="Tsz!kany at dusk seen from above: a dark six-walled city lit by lanterns, a market street winding to a great cavern where a black dragon waits, a silver dragon on the highest spire">
+<figcaption>Tsz!kany at dusk, its market street winding down to the cavern at its heart.</figcaption>
+</figure>
+
 Tsz!kany is the east-most drache!holt in the M!tep Desert. The !holt is run by
 black and silver Drache.
 

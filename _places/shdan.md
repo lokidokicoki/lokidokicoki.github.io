@@ -5,6 +5,11 @@ summary:
   Western drache!holt in the M!tep Desert. Run by white and bronze Drache.
 ---
 
+<figure class="page-banner">
+<img src="{{ '/assets/shdan.jpg' | relative_url }}" alt="Sh!dan seen from above: a pale six-walled city with bronze domes on sea cliffs, a white dragon on a frosted tower and a bronze dragon over the waves, in sea fog">
+<figcaption>Sh!dan, the westernmost drache!holt, on the cliffs above the ocean.</figcaption>
+</figure>
+
 Sh!dan is the west-most drache!holt in the M!tep Desert. The !holt is run by
 white and bronze Drache.
 
