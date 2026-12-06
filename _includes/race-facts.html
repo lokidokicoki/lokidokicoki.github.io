@@ -1,0 +1,14 @@
+{%- comment -%}
+  Fact panel at the top of a race page, from the page's front matter.
+  The illustration is optional.
+{%- endcomment -%}
+<aside class="fact-panel">
+{%- if page.illustration -%}<img src="{{ page.illustration | relative_url }}" alt="{{ page.illustration_alt }}">{%- endif -%}
+<dl>
+<dt>In Common</dt><dd>{{ page.common_name }}</dd>
+<dt>Plays as (5e)</dt><dd>{{ page.d5e }}</dd>
+{%- if page.arrived -%}<dt>Arrived</dt><dd><a href="{{ '/history/#timeline' | relative_url }}">{{ page.arrived }}</a></dd>{%- endif -%}
+<dt>Homelands</dt><dd>{% for h in page.homelands %}<a href="{{ h.url | relative_url }}">{{ h.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+{%- if page.peoples -%}<dt>Peoples</dt><dd>{% for p in page.peoples %}{{ p.name }} <span class="fact-note">{{ p.note }}</span>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd>{%- endif -%}
+</dl>
+</aside>

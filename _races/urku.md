@@ -1,9 +1,18 @@
 ---
-layout: page
+layout: race
 title: Ur'Ku
 summary:
   Heavily built humanoids living in tribes in the Skor'Dash and Le'She Scrub
 d5e: Orcs
+common_name: Orcs
+group: furistaz
+order: 3
+arrived: -10000HE
+homelands:
+  - { name: "Skor'Dash Scrub", url: "/geography/skordash-scrub" }
+  - { name: "Le'She Scrub", url: "/geography/leshe-scrub" }
+peoples:
+  - { name: "Sudhz Ur'Ku", note: "of the Le'She Scrub" }
 ---
 
 > "Ur'Ku are savage humanoids with stooped postures, piggish faces, and

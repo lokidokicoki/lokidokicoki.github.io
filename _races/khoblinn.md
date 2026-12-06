@@ -1,8 +1,13 @@
 ---
-layout: page
+layout: race
 title: Khob'Linn
 summary: Small humanoids, related to the Ur'Ku
 d5e: Goblins
+common_name: Goblins
+group: kin
+order: 6
+homelands:
+  - { name: "Skor'Dash Scrub", url: "/geography/skordash-scrub" }
 ---
 
 > "Khob'Linn are small, black-hearted humanoids that lair in despoiled dungeons

@@ -1,8 +1,18 @@
 ---
-layout: page
+layout: race
 title: ^Truar
 summary: The Silva^truar and Drya^truar
 d5e: Elf
+common_name: Elves
+group: furistaz
+order: 2
+arrived: -10000HE
+homelands:
+  - { name: "Be^lash", url: "/geography/belash" }
+  - { name: "Kal^verthian Forest", url: "/geography/kalverthian-forest" }
+peoples:
+  - { name: "Silva^truar", note: "of Be^lash" }
+  - { name: "Drya^truar", note: "of the Kal^verthian Forest" }
 ---
 
 > The ^Truar are a magical people of otherworldly grace, living in the world but

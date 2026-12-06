@@ -202,8 +202,8 @@ blockquote {
   font-size: $small-font-size;
 }
 
-// Fact panel at the top of each god page.
-.god-facts {
+// Fact panel at the top of god and race pages.
+.fact-panel {
   display: flex;
   gap: 24px;
   align-items: center;
@@ -257,5 +257,31 @@ blockquote {
     font-style: italic;
     color: $brand-color;
     text-align: center;
+  }
+}
+
+.fact-note {
+  color: $brand-color;
+  font-size: $small-font-size;
+  font-style: italic;
+}
+
+.card-summary {
+  margin: 0 0 6px;
+  font-size: $small-font-size;
+}
+
+// Fact panels: labels beside values on wider screens.
+@media screen and (min-width: $on-palm) {
+  .fact-panel dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 20px;
+    row-gap: 6px;
+    align-items: baseline;
+  }
+
+  .fact-panel dd {
+    margin: 0;
   }
 }

@@ -1,8 +1,16 @@
 ---
-layout: page
+layout: race
 title: Drache!zin
 summary: Tall, reptilian humanoids, related to the Drache
 d5e: Dragonborn
+common_name: Dragonborn
+group: furistaz
+order: 1
+arrived: "-300000HE (the Drache)"
+homelands:
+  - { name: "M!tep Desert", url: "/geography/mtep-desert" }
+peoples:
+  - { name: "Chromatic and metallic", note: "by the colour of the Drache they descend from" }
 ---
 
 > The Drache!zin look very much like Drache standing erect in humanoid form,
