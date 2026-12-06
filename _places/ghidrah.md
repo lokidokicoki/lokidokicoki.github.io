@@ -3,6 +3,9 @@ layout: page
 title: Ghi!drah
 summary:
   Northern drache!holt in the M!tep Desert. Run by green and copper Drache.
+region: "M!tep Desert"
+order: 3
+card_image: /assets/ghidrah.jpg
 ---
 
 <figure class="page-banner">

@@ -3,6 +3,8 @@ layout: page
 title: Xindao
 summary: Northern country of the Ripwise Lands
 continent: rip
+order: 1
+card_image: /assets/region-xindao.jpg
 ---
 
 ## Summary

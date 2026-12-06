@@ -3,6 +3,8 @@ layout: page
 title: Islandia
 summary: Northern polar expanse
 continent: other
+order: 1
+card_image: /assets/region-islandia.jpg
 ---
 
 Very little is known about Islandia...

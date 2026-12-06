@@ -6,6 +6,9 @@ summary:
   Originally built to hold off the ^Truar forces during the war, the focus of
   the city has shifted somewhat to trade and commerce and is now the third
   largest city in Hylur.
+region: "Hyluria"
+order: 2
+card_image: /assets/place-allerton.jpg
 ---
 
 ## Location

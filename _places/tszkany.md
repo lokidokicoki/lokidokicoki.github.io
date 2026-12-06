@@ -3,6 +3,9 @@ layout: page
 title: Tsz!kany
 summary:
   Eastern drache!holt in the M!tep Desert. Run by black and silver Drache.
+region: "M!tep Desert"
+order: 5
+card_image: /assets/tszkany.jpg
 ---
 
 <figure class="page-banner">

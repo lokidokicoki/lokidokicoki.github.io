@@ -3,6 +3,8 @@ layout: page
 title: Shirak Wastes
 summary: Northern tundra and mountains
 continent: spin
+order: 1
+card_image: /assets/region-shirak-wastes.jpg
 ---
 
 ## Summary

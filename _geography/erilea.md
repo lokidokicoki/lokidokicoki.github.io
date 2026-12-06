@@ -4,6 +4,8 @@ title: Erilea
 summary:
   Eastern country nestled between the Mro'gabtak Belt and the Darak Wastes.
 continent: spin
+order: 11
+card_image: /assets/region-erilea.jpg
 ---
 
 ## Summary

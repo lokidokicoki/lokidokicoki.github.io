@@ -3,6 +3,8 @@ layout: page
 title: Skor'Dash Scrub
 summary: West coast country, inhabited by the Ur'Ku and Khob'Linn
 continent: spin
+order: 3
+card_image: /assets/region-skordash-scrub.jpg
 ---
 
 The Skor'Dash Scrub - taken from "A traveller's diary by Grundel Hammerkin"

@@ -5,6 +5,9 @@ summary:
   Nestled in the bow of the K^ren River, the Imperial city of Hylur is an
   impressive sight. A white central tower (called the Spire) projects from the
   citadel and is easily the tallest building in all of Hyluria.
+region: "Hyluria"
+order: 1
+card_image: /assets/hylur.jpg
 ---
 
 <figure class="page-banner">

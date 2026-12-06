@@ -3,6 +3,8 @@ layout: page
 title: Le'She Scrub
 summary: Eastern equatorial country
 continent: spin
+order: 8
+card_image: /assets/region-leshe-scrub.jpg
 ---
 
 The Le'She Scrub - taken from "A traveller's diary by Grundel Hammerkin"

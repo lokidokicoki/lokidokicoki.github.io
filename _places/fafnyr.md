@@ -2,6 +2,9 @@
 layout: page
 title: Faf!nyr
 summary: Central drache!holt in the M!tep Desert. Run by blue and brass Drache.
+region: "M!tep Desert"
+order: 1
+card_image: /assets/fafnyr.jpg
 ---
 
 <figure class="page-banner">

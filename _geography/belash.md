@@ -3,6 +3,8 @@ layout: page
 title: Be^lash
 summary: East coast country, inhabited by the ^Truar
 continent: spin
+order: 6
+card_image: /assets/region-belash.jpg
 ---
 
 Be^lash - taken from "A traveller's diary by Grundel Hammerkin"

@@ -2,6 +2,9 @@
 layout: page
 title: Per^doth
 summary: The southern capital of Be^lash
+region: "Be^lash"
+order: 1
+card_image: /assets/peridoth-belash.jpg
 ---
 
 Elegant towers and low softly shaped bungalows made of an iridescent olive green

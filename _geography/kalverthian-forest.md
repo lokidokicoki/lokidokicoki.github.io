@@ -3,6 +3,8 @@ layout: page
 title: Kal^verthian Forest
 summary: Dense forest spanning the northern Spinward Marches
 continent: spin
+order: 2
+card_image: /assets/region-kalverthian-forest.jpg
 ---
 
 The Kal^verthian Forest taken from "A traveller's diary by Grundel Hammerkin"
