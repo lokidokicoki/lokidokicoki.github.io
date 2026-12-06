@@ -1,0 +1,31 @@
+# Story arcs for the Chronicle on the home page, in story order.
+# Sessions are numbered as in the post filenames (…-session-N.md).
+# A session not listed here still appears, under "Latest".
+- name: "And so it begins…"
+  sessions: [1]
+- name: The Shattered Heart
+  sessions: [2, 3]
+- name: To the Big City
+  sessions: [4, 5]
+- name: Deorcþeng
+  sessions: [6, 7, 8, 9, 10]
+- name: Life in the City
+  sessions: [11, 12]
+- name: The Flowering Gala
+  sessions: [13, 14, 15]
+- name: A Pub of Their Own
+  sessions: [16]
+- name: Missing Symbols and Dead Priests
+  sessions: [17, 18, 19]
+- name: The Carterby Bandits
+  sessions: [20, 21, 22]
+- name: Grakklewood and the Museum Heist
+  sessions: [23, 24, 25]
+- name: Into the M!tep Desert
+  sessions: [26, 27, 28]
+- name: Kh!za!dum
+  sessions: [29, 30, 31]
+- name: Life on an Ocean Wave
+  sessions: [32, 33, 34]
+- name: The Dread Isle
+  sessions: [35]
