@@ -1,0 +1,12 @@
+{%- comment -%}
+  Sets session_number and session_arc for the current post, from its
+  filename (…-session-N.md) and _data/arcs.yml.
+{%- endcomment -%}
+{%- assign session_number = nil -%}
+{%- assign session_arc = nil -%}
+{%- if page.slug contains "session-" -%}
+{%- assign session_number = page.slug | remove: "session-" | plus: 0 -%}
+{%- for arc in site.data.arcs -%}
+{%- if arc.sessions contains session_number -%}{%- assign session_arc = arc.name -%}{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
