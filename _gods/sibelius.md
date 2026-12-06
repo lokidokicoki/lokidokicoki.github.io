@@ -4,6 +4,7 @@ title: Sibelius
 summary: The Bright, wielder of powers magick and arcane
 order: 2
 siexta: Enlightenment
+siexta_code: E
 patrons: Mages, Wizards and Warlocks
 emblem: /assets/sibelius-emblem.png
 emblem_alt: The Flame of Sibelius, a silver altar ornament holding a pale blue fire

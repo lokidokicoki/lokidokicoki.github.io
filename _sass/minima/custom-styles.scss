@@ -624,3 +624,104 @@ blockquote {
     .compass-w, .compass-e { text-align: center; }
   }
 }
+
+// History: the six Siexta as cards.
+.siexta-card {
+  text-decoration: none;
+  color: $text-color;
+
+  h3 {
+    margin: 6px 0 0;
+    color: $site-title-color;
+  }
+
+  &:hover {
+    border-color: $site-title-color;
+  }
+}
+
+.siexta-number {
+  font-size: $small-font-size;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  color: $brand-color;
+  margin-bottom: 6px;
+}
+
+.siexta-code {
+  margin: 0 0 4px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.4rem;
+  color: $heading-color;
+}
+
+// History: a vertical timeline grouped by era.
+.timeline {
+  border-left: 2px solid $brand-color-dark;
+  padding-left: 24px;
+  margin-left: 8px;
+}
+
+.timeline-era {
+  position: relative;
+  margin: $spacing-unit 0 8px;
+  color: $site-title-color;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 0.35em;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: $site-title-color;
+  }
+}
+
+.timeline-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    padding: 4px 0;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -29px;
+      top: 0.75em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: $brand-color;
+    }
+  }
+}
+
+.timeline-date {
+  flex: 0 0 7.5em;
+  font-variant-numeric: tabular-nums;
+  color: $brand-color;
+}
+
+@include media-query($on-palm) {
+  .timeline-events li {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .timeline-date {
+    flex-basis: auto;
+  }
+}
+
+.history-credit {
+  text-align: right;
+  font-size: $small-font-size;
+  color: $brand-color;
+}

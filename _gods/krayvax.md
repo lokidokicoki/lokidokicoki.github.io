@@ -4,6 +4,7 @@ title: KrayVax
 summary: The Destroyer, Hammer, Thunderer, Hound of War!
 order: 6
 siexta: Reaping
+siexta_code: R
 patrons: Fighters and Barbarians
 emblem: /assets/krayvax-emblem.png
 emblem_alt: The Fist of KrayVax, an armoured gauntlet before a shield with crossed axe and hammer
