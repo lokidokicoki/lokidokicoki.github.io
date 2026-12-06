@@ -45,12 +45,20 @@ See [here for deities](/magic-and-religion)
 
 ## Tuuk Banners
 
-![Whispering Eye](/assets/whispering-eye.png) The Whispering Eye
+![Whispering Eye](/assets/whispering-eye-banner.png) The Whispering Eye
 
-![Razor Fang](/assets/razor-fang.png) Razor Fang
+![Razor Fang](/assets/razor-fang-banner.png) Razor Fang
 
-![Hounds of Sto'Vo'Kor](/assets/hounds-of-stovokor.png) Hounds of Sto'Vo'Kor
+![Hounds of Sto'Vo'Kor](/assets/hounds-of-stovokor-banner.png) Hounds of Sto'Vo'Kor
 
-![Bloodied Claw](/assets/bloodied-claw.png) Bloodied Claw
+![Bloodied Claw](/assets/bloodied-claw-banner.png) Bloodied Claw
 
-![Sons of Feh'Kir](/assets/sons-of-fehkir-small.jpg) Sons of Feh'Kir
+![Sons of Feh'Kir](/assets/sons-of-fehkir-banner.png) Sons of Feh'Kir
+
+![Jackal's Paw](/assets/jackals-paw-banner.png) Jackal's Paw
+
+![Scorching Sun](/assets/scorching-sun-banner.png) Scorching Sun
+
+![Broken Arrow](/assets/broken-arrow-banner.png) Broken Arrow
+
+![Voice of the Storm](/assets/voice-of-the-storm-banner.png) Voice of the Storm
