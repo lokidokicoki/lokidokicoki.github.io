@@ -2,7 +2,15 @@
 layout: page
 title: The 'Finger' Franchise
 summary: Player-owned taverns, and a ship
+group: party
+order: 2
+card_image: /assets/misc-pubs.jpg
 ---
+
+<figure class="page-figure">
+<img src="{{ '/assets/misc-pubs.jpg' | relative_url }}" alt="The Stiff Finger, a three-storey timber tavern with stables and a sign shaped like a stiff upright finger">
+<figcaption>The Stiff Finger, in the Thorns of the Imperial City.</figcaption>
+</figure>
 
 Our heroes' habit of buying any establishment they drink in has left them with
 a small chain of taverns, all with "Finger" in the name, and, more recently, a

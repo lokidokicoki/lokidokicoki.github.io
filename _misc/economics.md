@@ -2,7 +2,15 @@
 layout: page
 title: Economics
 summary: Currencies and exchange rates
+group: world
+order: 2
+card_image: /assets/misc-economics.jpg
 ---
+
+<figure class="page-figure">
+<img src="{{ '/assets/misc-economics.jpg' | relative_url }}" alt="Five coins of copper, silver, electrum, gold and platinum, each stamped with a tower, beside a balance scale and a ledger">
+<figcaption>The coin of the realm.</figcaption>
+</figure>
 
 ## Coin names
 

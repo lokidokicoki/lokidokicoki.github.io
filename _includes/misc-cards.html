@@ -1,0 +1,15 @@
+{%- comment -%}
+  Cards for the Misc pages in one group (include.group), in order. Each page
+  may set card_image in its front matter; otherwise its initial is shown.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- assign items = site.misc | where: "group", include.group | sort: "order" -%}
+<div class="card-grid card-grid-wide quick-links">
+{%- for item in items -%}
+<a class="card" href="{{ item.url | relative_url }}">
+{%- if item.card_image -%}<img class="card-cover" src="{{ item.card_image | relative_url }}" alt="">{%- else -%}<div class="card-cover card-initial" aria-hidden="true">{{ item.title | remove: "The " | remove: "'" | slice: 0 }}</div>{%- endif -%}
+<h3>{{ item.title }}</h3>
+<p class="card-summary">{{ item.summary }}</p>
+</a>
+{%- endfor -%}
+</div>

@@ -1,8 +1,16 @@
 ---
 layout: page
 title: The Rules
-summary: How to play the most complicated game
+summary: How to play Finger-or-Toe, the most complicated game
+group: diversions
+order: 1
+card_image: /assets/misc-rules.jpg
 ---
+
+<figure class="page-figure">
+<img src="{{ '/assets/misc-rules.jpg' | relative_url }}" alt="A blindfolded silver-scaled dragonborn sniffing warily at a bare foot held out by a grinning orc woman, with a pile of coins between them">
+<figcaption>A tense round of Finger-or-Toe.</figcaption>
+</figure>
 
 Excerpt from Tynlurm the Iron Scaled's memoir
 
