@@ -1,0 +1,81 @@
+# The party, shown on the Our Heroes page. portrait (card) and portrait_large
+# (opened on click) are optional; without a portrait the card shows the
+# hero's initial.
+current:
+  - name: Tynluwurm the Iron-Scaled
+    quote: "I am Tynwurm"
+    portrait: /assets/hero-tynwurm.jpg
+    portrait_large: /assets/hero-tynwurm-large.jpg
+    race: { name: "Silver Drache!zin", url: "/races/drachezin" }
+    class: Pit-fighter
+    from: { name: "Tsz!kany", url: "/places/tszkany" }
+    companion: Edgar Allen Crow, a pet raven
+  - name: Ulunnuh the Mad
+    quote: "Stop calling me Pulunnuh!"
+    portrait: /assets/hero-ulunnuh.jpg
+    portrait_large: /assets/hero-ulunnuh-large.jpg
+    race: { name: "Half Ur'Ku, half Drya^truar", url: "/races/urku" }
+    class: Rogue
+    from: { name: "Fah'Khan; grew up in Ik'Ran", url: "/geography/skordash-scrub#fahkhan" }
+  - name: Szithluon
+    quote: "Call me Szithy"
+    portrait: /assets/hero-szithy.jpg
+    portrait_large: /assets/hero-szithy-large.jpg
+    race: { name: "Bronze Drache!zin", url: "/races/drachezin" }
+    class: Ranger
+    from: { name: "Sh!dan", url: "/places/shdan" }
+    companion: Jiji, a faithful black panther
+  - name: Ningri Golith
+    quote: "Give it up for pimp daddy NinnyG!"
+    portrait: /assets/hero-ningri.jpg
+    portrait_large: /assets/hero-ningri-large.jpg
+    race: { name: "Nordzwergar", url: "/races/zwergar" }
+    class: Wizard
+    from: { name: "A Zwergar stadt in the Shirak Wastes", url: "/geography/shirak-wastes" }
+  - name: Luas
+    portrait: /assets/hero-luas.jpg
+    portrait_large: /assets/hero-luas-large.jpg
+    quote: "I give it you for a nice price, yes?"
+    race: { name: "Erilean Urman", url: "/races/urman" }
+    class: Sorcerer, definitely not a charlatan
+    from: { name: "Erilea", url: "/geography/erilea" }
+  - name: Graxari
+    portrait: /assets/hero-graxari.jpg
+    portrait_large: /assets/hero-graxari-large.jpg
+    quote: "Grax, but I'm more fabulous"
+    race: { name: "Ur'Ku", url: "/races/urku" }
+    class: Bard-barian
+    from: { name: "Dar'Sek", url: "/geography/leshe-scrub#darsek" }
+
+former:
+  - name: OBD
+    portrait: /assets/hero-obd.jpg
+    portrait_large: /assets/hero-obd-large.jpg
+    about: Enigmatic Half-Silva^truar bard.
+    whereabouts: Unknown, after disappearing into a swirly coloured-lighty thing.
+  - name: Celasar Syva
+    portrait: /assets/hero-celasar.jpg
+    portrait_large: /assets/hero-celasar-large.jpg
+    about: Silva^truar wizard.
+    whereabouts: The Imperial Citadel, researching the Grithryx.
+  - name: Chelataur
+    portrait: /assets/hero-chelataur.jpg
+    portrait_large: /assets/hero-chelataur-large.jpg
+    about: Red Drache!zin warrior.
+    whereabouts: Roaming Tandive.
+
+accolades:
+  - Battle Arena Champions, 719HE
+  - Heroes of Carterby
+
+holdings:
+  - name: The Stiff Finger
+    note: tavern, Imperial City of Hylur
+    url: /misc/pubs
+  - name: The Middle Finger
+    note: tavern, Carterby
+    url: /misc/pubs
+  - name: The Fish Finger
+    note: tavern, Al-Ashkar (formerly the Jolly Sea Pig)
+  - name: The Teeth
+    note: ship, a 70% share (formerly The Deadman's Finger)

@@ -4,81 +4,42 @@ title: Our Heroes
 summary: The brave adventurers currently causing trouble in Hyluria
 ---
 
-# Current party members
+The brave (and occasionally competent) adventurers currently causing trouble in
+Hyluria. Their deeds are recorded session by session on the
+[home page](/).
 
-The party has the following Accolades
+## The Party
 
-- Battle Arena Champions 719HE
-- Heroes of Carterby
+{% include hero-cards.html group="current" %}
 
-## Tynluwurm the Iron-Scaled
+## Holdings & Accolades
 
-![Tynluwurm](/assets/tynluwurn-the-iron-scaled.png)
+<div class="holdings">
+<div>
+<h3>Accolades</h3>
+<ul>
+{%- for a in site.data.heroes.accolades -%}<li>{{ a }}</li>{%- endfor -%}
+</ul>
+</div>
+<div>
+<h3>Holdings</h3>
+<ul>
+{%- for h in site.data.heroes.holdings -%}<li>{% if h.url %}<a href="{{ h.url | relative_url }}">{{ h.name }}</a>{% else %}{{ h.name }}{% endif %} <span class="fact-note">{{ h.note }}</span></li>{%- endfor -%}
+</ul>
+</div>
+</div>
 
-"I am Tynwurm"
+## Former Party Members
 
-Silver Drache!zin pit-fighter from [Tsz!kany](/places/tszkany)
+{% include hero-cards.html group="former" %}
 
-### Edgar Allen Crow
+## The Party, as First Imagined
 
-A pet raven
+The original party, before the scholars got hold of them.
 
-## Ulunnuh the Mad
-
-"Stop calling me Pulunnuh!"
-
-Half Ur'Ku, half Drya^truar Rogue, originally from Fah'Khan, grew up in Ik'Ran
-in the Skor'Dash scrub
-
-![Ulunnuh](/assets/ulunnuh-the-mad.png)
-
-## Szithluon
-
-"Call me Szithy"
-
-Bronze Drache!zin ranger from Sh!dan
-
-![Szithluon](/assets/szithluon.png)
-
-### Jiji
-
-Faithful Black panther companion
-
-## Ningri Golith
-
-"Give it up for pimp daddy NinnyG!"
-
-Nordzwergar wizard from (one of) the Zwergar stadts in the Shirak Wastes
-
-![Ningri Golith](/assets/ningri-golith.png)
-
-## Luas
-
-"I give it you for a nice price, yes?"
-
-Erilean sorcerer, definitely not a charlatan, nope, he is as honest as the day
-is long.
-
-## Graxari
-
-"Grax, but I'm more fabulous"
-
-An Ur'Ku bard-barian hailing from Dar'Sek
-
----
-
-## Former party members
-
-### OBD
-
-Enigmatic Half-Silva^truar bard. Disappeared into swirly coloured-lighty thing.
-Current whereabouts; unknown.
-
-### Celasar Syva
-
-Silva^truar wizard. Current whereabouts; Imperial Citadel, researching the
-Grithryx.
-
-### Chelataur
-
-Red Drache!zin warrior. Current whereabouts; roaming Tandive.
+<div class="first-imagined">
+<figure><img src="{{ '/assets/tynluwurn-the-iron-scaled.png' | relative_url }}" alt="Tynluwurm as a pixel-art figure"><figcaption>Tynluwurm</figcaption></figure>
+<figure><img src="{{ '/assets/ulunnuh-the-mad.png' | relative_url }}" alt="Ulunnuh as a pixel-art figure"><figcaption>Ulunnuh</figcaption></figure>
+<figure><img src="{{ '/assets/szithluon.png' | relative_url }}" alt="Szithluon and Jiji as a pixel-art figure"><figcaption>Szithluon</figcaption></figure>
+<figure><img src="{{ '/assets/ningri-golith.png' | relative_url }}" alt="Ningri Golith as a pixel-art figure"><figcaption>Ningri Golith</figcaption></figure>
+</div>

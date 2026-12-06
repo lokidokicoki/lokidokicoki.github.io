@@ -1,0 +1,22 @@
+{%- comment -%}
+  Hero cards from _data/heroes.yml: include.group is "current" or "former".
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+<div class="card-grid card-grid-wide">
+{%- assign heroes = site.data.heroes[include.group] -%}
+{%- for hero in heroes -%}
+<article class="card hero-card" id="{{ hero.name | slugify }}">
+{%- if hero.portrait -%}<a href="{{ hero.portrait_large | default: hero.portrait | relative_url }}" title="View the full portrait"><img class="card-plate" src="{{ hero.portrait | relative_url }}" alt="Portrait of {{ hero.name }}"></a>{%- else -%}<div class="hero-portrait hero-initial" aria-hidden="true">{{ hero.name | slice: 0 }}</div>{%- endif -%}
+<h3>{{ hero.name }}</h3>
+{%- if hero.quote -%}<p class="card-epithet">"{{ hero.quote }}"</p>{%- endif -%}
+<dl>
+{%- if hero.about -%}<dt>Was</dt><dd>{{ hero.about }}</dd>{%- endif -%}
+{%- if hero.race -%}<dt>Race</dt><dd><a href="{{ hero.race.url | relative_url }}">{{ hero.race.name }}</a></dd>{%- endif -%}
+{%- if hero.class -%}<dt>Class</dt><dd>{{ hero.class }}</dd>{%- endif -%}
+{%- if hero.from -%}<dt>From</dt><dd><a href="{{ hero.from.url | relative_url }}">{{ hero.from.name }}</a></dd>{%- endif -%}
+{%- if hero.companion -%}<dt>Companion</dt><dd>{{ hero.companion }}</dd>{%- endif -%}
+{%- if hero.whereabouts -%}<dt>Whereabouts</dt><dd>{{ hero.whereabouts }}</dd>{%- endif -%}
+</dl>
+</article>
+{%- endfor -%}
+</div>
