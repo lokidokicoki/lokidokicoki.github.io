@@ -1,0 +1,17 @@
+{%- comment -%}
+  Fact panel at the top of a god page, from the page's front matter. Devoted
+  Tuuks are looked up from _data/tuuks.yml by the god's title.
+{%- endcomment -%}
+{%- assign devoted = "" | split: "" -%}
+{%- for group in site.data.tuuks -%}{%- for tuuk in group.tuuks -%}
+{%- if tuuk.deities contains page.title -%}{%- assign devoted = devoted | push: tuuk -%}{%- endif -%}
+{%- endfor -%}{%- endfor -%}
+<aside class="god-facts">
+<img src="{{ page.emblem | relative_url }}" alt="{{ page.emblem_alt }}">
+<dl>
+<dt>Known as</dt><dd>{{ page.summary }}</dd>
+<dt>Siexta</dt><dd><a href="{{ '/history/#calendar' | relative_url }}">{{ page.order }}{% case page.order %}{% when 1 %}st{% when 2 %}nd{% when 3 %}rd{% else %}th{% endcase %} Siexta, {{ page.siexta }}</a></dd>
+{%- if page.patrons -%}<dt>Patron of</dt><dd>{{ page.patrons }}</dd>{%- endif -%}
+{%- if devoted.size > 0 -%}<dt>Devoted Tuuks</dt><dd>{% for tuuk in devoted %}<a href="{{ '/races/urku' | relative_url }}#{{ tuuk.name | slugify }}">{{ tuuk.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>{%- endif -%}
+</dl>
+</aside>

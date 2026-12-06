@@ -4,9 +4,9 @@
 {%- endcomment -%}
 {%- for group in site.data.tuuks -%}
 <h3 class="tuuk-region">{% if group.url %}<a href="{{ group.url | relative_url }}">{{ group.region }}</a>{% else %}{{ group.region }}{% endif %}</h3>
-<div class="tuuk-grid">
+<div class="card-grid">
 {%- for tuuk in group.tuuks -%}
-<article class="tuuk-card">
+<article class="card" id="{{ tuuk.name | slugify }}">
 <img src="{{ tuuk.banner | relative_url }}" alt="Banner of {{ tuuk.name }}" loading="lazy">
 <h4>{{ tuuk.name }}</h4>
 <dl>

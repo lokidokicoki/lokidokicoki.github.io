@@ -1,25 +1,31 @@
 ---
-layout: page
+layout: god
 title: KrayVax
 summary: The Destroyer, Hammer, Thunderer, Hound of War!
+order: 6
+siexta: Reaping
+patrons: Fighters and Barbarians
+emblem: /assets/krayvax-emblem.png
+emblem_alt: The Fist of KrayVax, an armoured gauntlet before a shield with crossed axe and hammer
 ---
 
-## Summary
+## Nature
 
 KrayVax is the warrior of the Six. She is the mailed fist, the patron of
 Fighters and Barbarians. She is bawdy, gruffly spoken, quick to anger, quicker
 to action and laughs uproariously at the coarsest jokes.
 
-KrayVax appears as a middle aged female of the supplicant's race, tall and
+## Appearance
+
+KrayVax appears as a middle-aged female of the supplicant's race, tall and
 impressively muscled. She is usually seen wearing a mix of armours, sometimes
 studded leather, sometimes a full plate mail, and carries a variety of melee
 weapons.
 
 ## Emblem
 
-A war banner displaying the Fist of KrayVax
-
-![Fist of Krayvax](/assets/krayvax-fist.jpg)
+The Fist of KrayVax: an armoured gauntlet raised before a battle-scarred
+shield, borne on her war banners.
 
 ## Gifts
 
