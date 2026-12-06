@@ -1,0 +1,127 @@
+# Dramatis personae, grouped. portrait (card) and portrait_large (opened on
+# click) are optional; without a portrait the card shows the initial.
+# first_met is a session number.
+- group: The Imperial Court
+  people:
+    - name: Empress Lyra of Hyluria
+      portrait: /assets/npc-lyra.jpg
+      portrait_large: /assets/npc-lyra-large.jpg
+      role: Empress of Hyluria
+      race: { name: Urman, url: /races/urman }
+      where: { name: The Imperial Citadel, url: /places/imperial-city-of-hylur }
+      notes: Middle-aged (probably), with black hair. Clever and quick-witted, she is attended by Scholar Qi^ldor and Grand Duke di Karabas.
+      first_met: 6
+    - name: Scholar Qi^ldor
+      portrait: /assets/npc-qildor.jpg
+      portrait_large: /assets/npc-qildor-large.jpg
+      role: Scholar of the Imperial Citadel
+      race: { name: Silva^truar, url: /races/truar }
+      where: { name: The 2nd Hexant of the Imperial Citadel, url: /places/imperial-city-of-hylur }
+      notes: An old high elf of some 620 years, wizened, bookish and quiet, who unusually lives among humans, far from his native Be^lash. Author of The Formal History of Hyluria.
+    - name: Grand Duke di Karabas
+      portrait: /assets/npc-karabas.jpg
+      portrait_large: /assets/npc-karabas-large.jpg
+      role: Commander of the Imperial Army
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The War Rooms, KrayVax Hexant of the Citadel", url: /places/imperial-city-of-hylur }
+      notes: In his mid-forties, powerfully built, bearded, jovial and loud.
+    - name: Toman Knott
+      portrait: /assets/npc-toman.jpg
+      portrait_large: /assets/npc-toman-large.jpg
+      role: Clerk to the Empress
+      race: { name: Urman, url: /races/urman }
+      where: { name: The Imperial Citadel, url: /places/imperial-city-of-hylur }
+      notes: A long-serving clerk of thirty, slight of build, with a stutter.
+      first_met: 5
+
+- group: In the Imperial City
+  people:
+    - name: Goran Broadman
+      portrait: /assets/npc-goran.jpg
+      portrait_large: /assets/npc-goran-large.jpg
+      role: Landlord of the Stiff Finger
+      where: { name: The Stiff Finger, url: /misc/pubs }
+      notes: "A retired soldier of the Hylurian Army, late forties or early fifties, grey-bearded and bald on top: quiet, but menacing when he needs to be, with the casual air of an old soldier who has seen too much. He was happy to see the heroes take over Ye Olde Weathered Spoone, which had been run by Big Chungus of the 'Urmans First' gang."
+      first_met: 13
+    - name: Rippin-meself-orf Scribbler
+      portrait: /assets/npc-scribbler.jpg
+      portrait_large: /assets/npc-scribbler-large.jpg
+      role: Purveyor of named meat products
+      race: { name: Urman, url: /races/urman }
+      where: { name: Wherever there's a crowd }
+      notes: An entrepreneur in his mid-thirties, shabby and a bit fat, peddling "fast food" (only because it took a while to catch) from a tray around his neck.
+      first_met: 13
+    - name: Corporal Hildrak Hammerstein
+      portrait: /assets/npc-hammerstein.jpg
+      portrait_large: /assets/npc-hammerstein-large.jpg
+      role: City guard
+      race: { name: Zwergar, url: /races/zwergar }
+      where: { name: The Imperial City, url: /places/imperial-city-of-hylur }
+      notes: With Guard Amir Ismat, he asked the heroes to help find the stolen Symbols and the missing children, waited patiently for hours while they went below, and went back to fill out the reports.
+      first_met: 16
+    - name: Garak Y!lemi
+      portrait: /assets/npc-garak.jpg
+      portrait_large: /assets/npc-garak-large.jpg
+      role: Wizard of the Mage College
+      race: { name: "Khob'Linn", url: /races/khoblinn }
+      where: { name: "The Mage College, Sibelius Hexant", url: /places/imperial-city-of-hylur }
+      notes: Practised in the art of necromancy, but not a practising necromancer. Oh no.
+    - name: Horfath Bjornsson
+      portrait: /assets/npc-horfath.jpg
+      portrait_large: /assets/npc-horfath-large.jpg
+      role: Proprietor of Horfath's Place
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The KrayVax Hexant, The Thorns", url: /places/imperial-city-of-hylur }
+      notes: A big bear of a man who runs Horfath's Place, a gym.
+      first_met: 17
+
+- group: Across the Spin
+  people:
+    - name: Grundel Hammerkin
+      portrait: /assets/npc-grundel.jpg
+      portrait_large: /assets/npc-grundel-large.jpg
+      role: Cartographer
+      race: { name: Urman, url: /races/urman }
+      where: { name: Everywhere }
+      notes: A mad old man who wanders the world compiling maps with his cat. Most of the maps on this site come from his traveller's diary.
+    - name: "Rath!kran Onyxclaw"
+      portrait: /assets/npc-rathkran.jpg
+      portrait_large: /assets/npc-rathkran-large.jpg
+      role: "Black Drache of Tsz!kany"
+      race: { name: Drache, url: /races/drachezin }
+      where: { name: "Her lair beneath Tsz!kany", url: /places/tszkany }
+      notes: Reached through the Alley of Tears, she hired the heroes to protect Rho!gar from the Skalikas, and did not eat them when they reported back. They count this as a win.
+      first_met: 27
+    - name: Tslak
+      portrait: /assets/npc-tslak.jpg
+      portrait_large: /assets/npc-tslak-large.jpg
+      role: Desert guide
+      race: { name: "Red Drache!zin", url: /races/drachezin }
+      where: { name: "The Blue Boar, Aj!daha", url: /places/ajdaha }
+      notes: A gruff veteran warrior who offered to guide the heroes to Kh!za!dum, for a price. They declined.
+      first_met: 29
+
+- group: At Sea
+  people:
+    - name: Captain Nyrax Vulkath
+      portrait: /assets/npc-nyrax.jpg
+      portrait_large: /assets/npc-nyrax-large.jpg
+      race: { name: "Bronze Drache!zin", url: /races/drachezin }
+      role: "Former captain of The Deadman's Finger"
+      where: { name: "The Fish Finger, Al-Ashkar" }
+      notes: Owner of the Jolly Sea-pig and captain of a warship, until a dragon turtle broke him. He renounced the sea, handed the party his tavern, and now props up its bar, squeaking whenever someone puts a glass of water in front of him.
+      first_met: 32
+    - name: Captain Karim Jabal
+      portrait: /assets/npc-karim.jpg
+      portrait_large: /assets/npc-karim-large.jpg
+      role: Captain of The Teeth
+      where: { name: The Teeth }
+      notes: First mate of The Deadman's Finger, he took command when Nyrax broke, and agreed a 70:30 share of the ship and its profits with the heroes.
+      first_met: 33
+    - name: Teeth Under Waves
+      portrait: /assets/npc-teeth.jpg
+      portrait_large: /assets/npc-teeth-large.jpg
+      role: Dragon turtle
+      where: { name: "The seas off Al-Ashkar" }
+      notes: Blamed for sinking ships, he was in fact hunting the black-sailed pirates. He agreed to help the heroes for 400 gold and some fish, and rips through pirate hulls with gusto.
+      first_met: 32

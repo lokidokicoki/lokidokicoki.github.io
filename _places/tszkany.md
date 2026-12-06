@@ -29,7 +29,7 @@ Total population \~10,000
   drache!zin), is the largest inn in the !holt.
   - Special drink: Virta - a date and An!grazi (a toxic desert lizard) spirit.
 - 'The Speared Bull', a small inn next to the Alley of Tears
-- Alley of Tears - largest street market - leads to RathKran Onyxclaw's
+- Alley of Tears - largest street market - leads to Rath!kran Onyxclaw's
   subterranean lair.
 
 ## Leadership
