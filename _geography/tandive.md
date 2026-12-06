@@ -1,31 +1,23 @@
 ---
-layout: page
+layout: region
 title: Tandive
 summary: Second largest Urman country
 continent: spin
 order: 4
 card_image: /assets/region-tandive.jpg
+settled: "-434HE. Fought for independence from the Hylurian Empire from 200HE, becoming a satellite state of the Empire in 212HE"
+inhabitants: "[Urman](/races/urman)"
+north: "[Kal^verthian Forest](/geography/kalverthian-forest)"
+east: "[Hylur](/geography/hyluria)"
+south: "[M!tep Desert](/geography/mtep-desert)"
+west: "[Skor'Dash Scrub](/geography/skordash-scrub)"
+map: /assets/tandive-full.jpg
+map_display: /assets/map-tandive.jpg
 ---
 
-Tandive - taken from "A traveller's diary by Grundel Hammerkin"
+Green and pleasant land. Farm land, the bread basket of the Spin. Dotted with little villages and even fewer small market towns with attached farm holdings.
 
-![Tandive](/assets/tandive-full.jpg)
-
-## Summary
-
-- History: settled in -434HE. Fought for independence from the Hylurian Empire
-  from 200HE, becoming a satellite state of the Empire in 212HE
-- Inhabitants: [Urman](/races/urman)
-- Description: green and pleasant land. Farm land, the bread basket of the Spin.
-  Dotted with little villages and even fewer small market towns with attached
-  farm holdings
-
-### Location
-
-- To the north; [Kal^verthian Forest](/geography/kalverthian-forest)
-- To the south; [M!tep Desert](/geography/mtep-desert)
-- To the east; [Hylur](/geography/hyluria)
-- To the west; [Skor'Dash Scrub](/geography/skordash-scrub)
+{% include region-map.html %}
 
 ## Places of note
 
@@ -126,8 +118,6 @@ Fishing and farming
 Fishing and farming
 
 ## Maps
-
-Fairhaven - taken from "A traveller's diary by Grundel Hammerkin"
 
 ![Fairhaven](/assets/fairhaven-tandive.jpg)
 

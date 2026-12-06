@@ -1,29 +1,23 @@
 ---
-layout: page
+layout: region
 title: Le'She Scrub
 summary: Eastern equatorial country
 continent: spin
 order: 8
 card_image: /assets/region-leshe-scrub.jpg
+settled: "-4000HE, when the Furistaz separated after their war"
+inhabitants: "[Sudhz Ur'Ku](/races/urku)"
+north: "[Be^lash](/geography/belash)"
+east: "[Zr^nbel Steps](/geography/zrinbel-steps) and the Strandish Ocean"
+south: "[Mro'Gabtak Belt](/geography/mrogabtak-belt)"
+west: "[M!tep Desert](/geography/mtep-desert)"
+map: /assets/leshe-scrub-full-map.jpg
+map_display: /assets/map-leshe-scrub.jpg
 ---
 
-The Le'She Scrub - taken from "A traveller's diary by Grundel Hammerkin"
+A vast, sun-scorched expanse of red earth and dry scrub, broken only by the odd stand of hardy trees and low, weathered hills.
 
-![Le'She Scrub](/assets/leshe-scrub-full-map.jpg)
-
-## Summary
-
-- History: settled in -4000HE, when the Furistaz separated after their war
-- Principal inhabitants: [Sudhz Ur'Ku](/races/urku)
-- Description: a vast, sun-scorched expanse of red earth and dry scrub, broken
-  only by the odd stand of hardy trees and low, weathered hills.
-
-### Location
-
-- To the north; [Be^lash](/geography/belash)
-- To the south; [Mro'Gabtak Belt](/geography/mrogabtak-belt)
-- To the east; [Zr^nbel Steps](/geography/zrinbel-steps) and the Strandish Ocean
-- To the west; [M!tep Desert](/geography/mtep-desert)
+{% include region-map.html %}
 
 ## Places of note
 

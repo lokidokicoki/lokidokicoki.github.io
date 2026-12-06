@@ -1,0 +1,24 @@
+---
+layout: page
+---
+{%- comment -%}
+  Region pages: a fact panel (settled, inhabitants, and a compass of
+  neighbours) from front matter, then the page's own text. Front-matter
+  values are Markdown, so they can hold links.
+{%- endcomment -%}
+<aside class="fact-panel region-panel">
+<dl>
+{%- if page.settled -%}<dt>Settled</dt><dd>{{ page.settled | markdownify | remove: "<p>" | remove: "</p>" }}</dd>{%- endif -%}
+{%- if page.inhabitants -%}<dt>Inhabitants</dt><dd>{{ page.inhabitants | markdownify | remove: "<p>" | remove: "</p>" }}</dd>{%- endif -%}
+</dl>
+{%- if page.north or page.south or page.east or page.west -%}
+<div class="compass" aria-label="Neighbouring lands">
+<div class="compass-n"><span>North</span>{{ page.north | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+<div class="compass-w"><span>West</span>{{ page.west | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+<div class="compass-c">{{ page.title }}</div>
+<div class="compass-e"><span>East</span>{{ page.east | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+<div class="compass-s"><span>South</span>{{ page.south | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+</div>
+{%- endif -%}
+</aside>
+{{ content }}

@@ -1,25 +1,19 @@
 ---
-layout: page
+layout: region
 title: Shirak Wastes
 summary: Northern tundra and mountains
 continent: spin
 order: 1
 card_image: /assets/region-shirak-wastes.jpg
+settled: "-4000HE"
+inhabitants: "[Nordzwergar](/races/zwergar)"
+north: "[Islandia](/geography/islandia)"
+east: "The Northern Wastes continue, beyond the Strandish Ocean, north of [Xindao](/geography/xindao)"
+south: "[Kal^verthian Forest](/geography/kalverthian-forest) and [Skor'Dash Scrub](/geography/skordash-scrub)"
+west: "The Northern Wastes continue, beyond the Bli'Karur Ocean"
 ---
 
-## Summary
-
-- History: settled in -4000HE
-- Inhabitants: [Nordzwergar](/races/zwergar)
-- Description: tundra, Mountains, icy, snowy
-
-### Location
-
-- To the north; [Islandia](/geography/islandia)
-- To the south; [Kal^verthian Forest](/geography/kalverthian-forest) and
-  [Skor'Dash Scrub](/geography/skordash-scrub)
-- To the east; the Strandish Ocean
-- To the west; the Bli'Karur Ocean
+The Shirak Wastes are the Spinward stretch of the Northern Wastes, the great band of tundra and icy, snow-bound mountains that runs right across the north of the world, below the polar ice of [Islandia](/geography/islandia).
 
 ## Places of note
 

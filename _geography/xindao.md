@@ -1,19 +1,16 @@
 ---
-layout: page
+layout: region
 title: Xindao
 summary: Northern country of the Ripwise Lands
 continent: rip
 order: 1
 card_image: /assets/region-xindao.jpg
+north: "[Shirak Wastes](/geography/shirak-wastes)"
+east: "Uncharted"
+south: "[Auslander](/geography/auslander)"
+west: "Strandish Ocean"
 ---
 
-## Summary
+Very little is known about Xindao...
 
-Very little is known about Xindao..
 
-### Location
-
-- To the north; [Shirak Wastes](/geography/shirak-wastes)
-- To the south; [Uzlankler](/geography/uzlankler)
-- To the east; uncharted
-- To the west; Strandish Ocean

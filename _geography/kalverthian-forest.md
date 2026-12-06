@@ -1,32 +1,23 @@
 ---
-layout: page
+layout: region
 title: Kal^verthian Forest
 summary: Dense forest spanning the northern Spinward Marches
 continent: spin
 order: 2
 card_image: /assets/region-kalverthian-forest.jpg
+settled: "-4000HE, when the Furistaz separated after their war"
+inhabitants: "[Drya^tru](/races/truar)"
+north: "The [Shirak Wastes](/geography/shirak-wastes)"
+east: "[Be^lash](/geography/belash) and the Strandish Ocean"
+south: "[Tandive](/geography/tandive) and the [Hylurian Empire](/geography/hyluria)"
+west: "The [Skor'Dash Scrub](/geography/skordash-scrub) and the Bli'Karur Ocean"
+map: /assets/kalverthian-forest.jpg
+map_display: /assets/map-kalverthian-forest.jpg
 ---
 
-The Kal^verthian Forest taken from "A traveller's diary by Grundel Hammerkin"
+Dense, deciduous in the south, progressively coniferous in the north. The elves live in grand tree houses in the canopy of the giant trees. Those in the north are hardier than their southern cousins, and fine hunters.
 
-![Kal^verthian Forest](/assets/kalverthian-forest.jpg)
-
-## Summary
-
-- History: settled in -4000HE, when the Furistaz separated after their war
-- Principal inhabitants: [Drya^tru](/races/truar)
-- Description: dense, deciduous in the south, progressively coniferous in the
-  north. The elves live in grand tree houses in the canopy of the giant trees.
-  Those in the north are hardier than their southern cousins, and fine hunters.
-
-### Location
-
-- To the north; the [Shirak Wastes](/geography/shirak-wastes)
-- To the south; [Tandive](/geography/tandive) and the
-  [Hylurian Empire](/geography/hyluria)
-- To the east; [Be^lash](/geography/belash) and the Strandish Ocean
-- To the west; The [Skor'Dash Scrub](/geography/skordash-scrub) and the
-  Bli'Karur Ocean
+{% include region-map.html %}
 
 ## Places of note
 
