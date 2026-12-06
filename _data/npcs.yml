@@ -83,7 +83,8 @@
       role: Cartographer
       race: { name: Urman, url: /races/urman }
       where: { name: Everywhere }
-      notes: A mad old man who wanders the world compiling maps with his cat. Most of the maps on this site come from his traveller's diary.
+      notes: "A mad old man who wanders the world compiling maps with his cat. Most of the maps on this site come from his traveller's diary. In Al-Ashkar he was flung out of the temple, cat and all, greeted every hero by name, and gave them a garbled warning about finding the last piece of \"you know, the Thingy!\" He seems to know rather more than he should."
+      first_met: 32
     - name: "Rath!kran Onyxclaw"
       portrait: /assets/npc-rathkran.jpg
       portrait_large: /assets/npc-rathkran-large.jpg
