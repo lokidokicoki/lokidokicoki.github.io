@@ -4,6 +4,7 @@ title: Rakshi
 summary: The Kind, knowledgeable in the healing arts
 order: 3
 siexta: Flowering
+siexta_code: F
 patrons: Clerics, Druids and Monks
 emblem: /assets/rakshi-emblem.png
 emblem_alt: The Staff of Rakshi, entwined with a flowering vine

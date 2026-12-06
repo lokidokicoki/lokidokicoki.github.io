@@ -4,6 +4,7 @@ title: Grayfoot
 summary: The Quiet, the hunter, the whisper on the wind
 order: 5
 siexta: Leaf fall
+siexta_code: LF
 patrons: Rangers and, on occasion, Rogues
 emblem: /assets/grayfoot-emblem.png
 emblem_alt: The Tracks of Grayfoot, three paw prints in a temple flagstone

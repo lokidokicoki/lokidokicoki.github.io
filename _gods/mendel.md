@@ -4,6 +4,7 @@ title: Mendel
 summary: The Swift, clearly an honourable and trustworthy individual
 order: 4
 siexta: Joy
+siexta_code: J
 emblem: /assets/mendel-emblem.png
 emblem_alt: The Eye of Mendel scratched into a stone wall beside a rope and a coin purse
 portrait_medium: /assets/mendel-portrait-medium.jpg

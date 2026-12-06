@@ -37,7 +37,7 @@ to the [M!tep Desert](/geography/mtep-desert).
 Drachen history at this point is bitter, with a rift forming between the
 chromatic and metallic Drache (along lines of support for and against the War of
 The Furistaz), leading to yet more conflict that raged for a thousand years
-before being settled by a peace treaty (The Sz!rz!des of Sz!ne).
+before being settled by a peace treaty (The Sz!rz!des of Sz!nes).
 
 Instrumental to the treaty was the creation of the Drache!holts. The
 Drache!holts are large cities run by a governing group (usually 1 Ancient of

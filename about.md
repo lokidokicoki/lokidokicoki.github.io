@@ -29,7 +29,8 @@ can be read in order from [the beginning](/session/2018/02/02/session-1.html).
 Dates in the write-ups use the Hylurian calendar, counted from the founding of
 the Empire (HE). A date such as **719HE/J27** means the 27th day of Joy, in the
 year 719 of the Empire. Each of the six seasons, or Siexta, has a short code: DW
-for Deep Winter, E for Enlightenment, F for Flowering, J for Joy, and so on. The
+for Deep Winter, E for Enlightenment, F for Flowering, J for Joy, LF for Leaf
+fall and R for Reaping. The
 [History](/history/#calendar) page explains the calendar in full.
 
 ## The Table

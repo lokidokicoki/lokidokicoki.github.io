@@ -1,0 +1,16 @@
+{%- comment -%}
+  The six Siexta of the year, one card per god, from the gods' front matter.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- assign gods = site.gods | sort: "order" -%}
+<div class="card-grid card-grid-wide">
+{%- for god in gods -%}
+<a class="card siexta-card" href="{{ god.url | relative_url }}">
+<span class="siexta-number">{{ god.order }}{% case god.order %}{% when 1 %}st{% when 2 %}nd{% when 3 %}rd{% else %}th{% endcase %} Siexta</span>
+<img class="card-emblem" src="{{ god.emblem | relative_url }}" alt="" loading="lazy">
+<h3>{{ god.siexta }}</h3>
+<p class="siexta-code">{{ god.siexta_code }}</p>
+<p class="card-summary">The season of {{ god.title }}</p>
+</a>
+{%- endfor -%}
+</div>

@@ -1,0 +1,14 @@
+{%- comment -%}
+  The History timeline, from _data/timeline.yml.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+<div class="timeline">
+{%- for era in site.data.timeline -%}
+<h3 class="timeline-era">{{ era.era }}</h3>
+<ol class="timeline-events">
+{%- for e in era.events -%}
+<li><span class="timeline-date">{{ e.date }}</span><span class="timeline-text">{% if e.url %}<a href="{{ e.url | relative_url }}">{{ e.text }}</a>{% else %}{{ e.text }}{% endif %}</span></li>
+{%- endfor -%}
+</ol>
+{%- endfor -%}
+</div>

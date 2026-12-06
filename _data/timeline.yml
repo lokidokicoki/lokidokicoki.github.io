@@ -1,0 +1,44 @@
+# The timeline on the History page, grouped by era. Events may have a url.
+# Add campaign milestones to the last era as they happen.
+- era: The Raw World
+  events:
+    - { date: "Pre-time", text: "The Six bring the world into being", url: /magic-and-religion/ }
+    - { date: "-300000HE", text: "The Drache arrive", url: /races/drachezin }
+    - { date: "-10000HE", text: "The Furistaz (the First Races: Ur'Ku, ^Truar and Zwergar) arrive", url: /races/ }
+
+- era: The War of the Furistaz
+  events:
+    - { date: "-8000HE", text: "The War of the Furistaz begins" }
+    - { date: "-4000HE", text: "The War of the Furistaz ends; the Furistaz (now incorporating the Drache) separate and settle their lands", url: /geography/ }
+
+- era: The Drache Wars
+  events:
+    - { date: "-3800HE", text: "The Drache Wars begin" }
+    - { date: "-2800HE", text: "The Drache Wars end with the signing of the Sz!rz!des of Sz!nes", url: /races/drachezin }
+
+- era: The Great Scourge
+  events:
+    - { date: "-2476HE", text: "Zarg rises and begins the Great Scourge" }
+    - { date: "-1910HE", text: "The Furistaz join forces to defeat Zarg in the War of Annihilation; the Zr^nbel Bridge is shattered", url: /geography/zrinbel-steps }
+
+- era: The Coming of the Urman
+  events:
+    - { date: "-505HE", text: "The Urman arrive on the coast of Be^lash", url: /races/urman }
+    - { date: "-434HE", text: "The Urman settle Tandive", url: /geography/tandive }
+    - { date: "-201HE", text: "The War of the Nehwist (the Next Race) begins: Urman against Silva^truar, Tandive against Be^lash" }
+
+- era: The Empire
+  events:
+    - { date: "0HE", text: "The War of the Nehwist ends with a peace accord between the Urman and the Silva^truar, and the Hylurian Empire is formed", url: /geography/hyluria }
+    - { date: "200HE", text: "Tandive starts its fight for independence", url: /geography/tandive }
+    - { date: "212HE", text: "Tandive becomes a satellite state of the Empire", url: /geography/tandive }
+    - { date: "402HE", text: "Scholar Qi^ldor publishes the Formal History of Hyluria", url: /misc/dramatis-personae#scholar-qi-ldor }
+    - { date: "700HE", text: "Strange events reported south of Hyluria" }
+
+- era: Our Heroes' Time
+  events:
+    - { date: "719HE/E10", text: "Our heroes meet in the market square of Fairhaven", url: /session/2018/02/02/session-1.html }
+    - { date: "719HE/F01", text: "The party acquire their first tavern, the Stiff Finger", url: /misc/pubs#the-stiff-finger }
+    - { date: "719HE/F16", text: "The Middle Finger joins the franchise", url: /misc/pubs#the-middle-finger }
+    - { date: "719HE/J26", text: "The party win the Fish Finger and a share in a ship, The Teeth", url: /misc/pubs#the-fish-finger }
+    - { date: "719HE", text: "Now! The story continues in the Chronicle", url: "/#the-chronicle" }

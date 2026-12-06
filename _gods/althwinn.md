@@ -4,6 +4,7 @@ title: Althwinn
 summary: The Most-high
 order: 1
 siexta: Deep Winter
+siexta_code: DW
 patrons: Paladins, Fighters and Clerics
 emblem: /assets/althwinn-emblem.png
 emblem_alt: The Glyph of Althwinn, inlaid in pearl and onyx on an offering box
