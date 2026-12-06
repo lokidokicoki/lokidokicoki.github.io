@@ -92,6 +92,11 @@ Maintenance cost: 3gp
 
 ## The Fish Finger
 
+<figure class="page-figure">
+<img src="{{ '/assets/pub-fish-finger.jpg' | relative_url }}" alt="A ramshackle harbourside tavern hung with fishing nets, its sign a fish pointing a finger, with a haggard bronze dragonborn captain at a table outside eyeing a glass of water">
+<figcaption>The Fish Finger, Al-Ashkar, with its regular.</figcaption>
+</figure>
+
 - **Formerly:** The Jolly Sea-pig
 - **Acquired:** 719HE/J26, from
   [Captain Nyrax Vulkath](/misc/dramatis-personae#captain-nyrax-vulkath), who
@@ -104,6 +109,11 @@ Maintenance cost: 3gp
 ## The Teeth
 
 The party's first ship, and the franchise's only vessel.
+
+<figure class="page-figure">
+<img src="{{ '/assets/pub-teeth.jpg' | relative_url }}" alt="A battered three-masted warship with a dragon-turtle figurehead, its captain at the helm with a spyglass, as a huge dragon turtle surfaces alongside">
+<figcaption>The Teeth under way, with Teeth Under Waves alongside.</figcaption>
+</figure>
 
 - **Formerly:** The Deadman's Finger, a warship
 - **Renamed:** Teeth Above Waves, a.k.a. The Teeth, on 719HE/J27
