@@ -21,7 +21,7 @@ The Kal^verthian Forest taken from "A traveller's diary by Grundel Hammerkin"
 
 - To the north; the [Shirak Wastes](/geography/shirak-wastes)
 - To the south; [Tandive](/geography/tandive) and the
-  [Hyluria Empire](/geography/hyluria)
+  [Hylurian Empire](/geography/hyluria)
 - To the east; [Be^lash](/geography/belash) and the Strandish Ocean
 - To the west; The [Skor'Dash Scrub](/geography/skordash-scrub) and the
   Bli'Karur Ocean
@@ -50,4 +50,4 @@ ancient stone circle
 
 ### Ashk^lon's Fast
 
-Ruins of a ancient stone building.
+Ruins of an ancient stone building.

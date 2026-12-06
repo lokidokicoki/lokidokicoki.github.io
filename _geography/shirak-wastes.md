@@ -23,7 +23,7 @@ continent: spin
 
 TBD
 
-### Obsidianes Gata
+### Obsidanes Gata
 
 The Black gate, the land entrance to the region. Two doors into the
 region-spanning wall.

@@ -49,7 +49,7 @@ Northern capital
 
 Crossroads town
 
-### Lir^an & Sim^ran
+### Li^rn & Sim^ran
 
 - Twin cities joined by a bridge over the River K^ren.
 - Docks
@@ -73,7 +73,7 @@ Southern capital
 
 ## Features
 
-### Re^leh Delta
+### Ry^leh Delta
 
 The River K^ren divides and divides, creating a delta, and maze of river ways
 and islets.

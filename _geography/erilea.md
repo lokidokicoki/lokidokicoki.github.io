@@ -16,8 +16,8 @@ continent: spin
 
 - To the north; [Tandive](/geography/tandive) and the
   [Skor'Dash Scrub](/geography/skordash-scrub)
-- To the south; [Mro'Gabtak Belt](/geography/mrogabtak-belt) To the east;
-  [Le'She Scrub](/geography/leshe-scrub)
+- To the south; [Mro'Gabtak Belt](/geography/mrogabtak-belt)
+- To the east; [Le'She Scrub](/geography/leshe-scrub)
 - To the west; The Bli'Karur Ocean
 
 ## Places of note:

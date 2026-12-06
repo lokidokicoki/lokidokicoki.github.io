@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Rakshi
-summary: The Kind, knowledgable in the healing arts
+summary: The Kind, knowledgeable in the healing arts
 ---
 
 ## Summary

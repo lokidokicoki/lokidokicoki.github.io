@@ -34,8 +34,8 @@ The stout Zwergar went under the mountains in the Shirak and Darak Wastes,
 hidden from prying eyes, loath to contact the outside world.
 
 Relations between the Chromatic and Metallic Drache were stretched to breaking
-point, leading to the Drache Wars. For a millennia the great beasts fought,
-finally seeing sense, ending the war and signing an accord leading relative
+point, leading to the Drache Wars. For a millennium the great beasts fought,
+finally seeing sense, ending the war and signing an accord leading to relative
 harmony.
 
 For a time, all was calm. Then a terrible evil reared its head, Zarg the
@@ -46,12 +46,12 @@ Only by the first races joining forces did they manage to send Zarg to the Outer
 Place, separated from the world and time.
 
 The face of the world had changed. The Zr^nbel Bridge had been shattered and was
-now the Zr^nbel Steps. The Rip was lost to the Spin, the Standish Ocean a
+now the Zr^nbel Steps. The Rip was lost to the Spin, the Strandish Ocean a
 barrier to all communication.
 
 Time passed, the first races returned to their homes, becoming more secluded.
 
-Men, Urman as they became to be known, arrived on the coast of Be^lash. From
+Men, Urman as they came to be known, arrived on the coast of Be^lash. From
 where, no record has ever been found. They moved along the K^ren River and
 settled the fertile farmland of Tandive. Some went south, through the Le'She
 Scrub and the Mro'Gabtak belt to colonise Erilea.

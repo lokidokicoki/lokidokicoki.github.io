@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Skor'Dash Scrub
-summary: East coast country, inhabited by the Truar
+summary: West coast country, inhabited by the Ur'Ku and Khob'Linn
 continent: spin
 ---
 
@@ -36,7 +36,7 @@ The Skor'Dash Scrub - taken from "A traveller's diary by Grundel Hammerkin"
 
 - Tuuk'Grav of The Whispering Eye.
 - Located on the influx of The Well of Althwinn.
-- Some Dryar^truar
+- Some Drya^truar
 
 ### Kah'Lesh
 

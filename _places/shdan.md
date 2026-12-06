@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Sh1dan
+title: Sh!dan
 summary:
   Western drache!holt in the M!tep Desert. Run by white and bronze Drache.
 ---
@@ -20,8 +20,8 @@ Total population \~10,000
 
 ## Layout
 
-- The Frozen Claw - tavern run by white drachezin, Vybelni
-- Blitz Finger - inn run by bronze drachezin called Blesko, mainly Ur'Ku
+- The Frozen Claw - tavern run by white drache!zin, Vybelni
+- Blitz Finger - inn run by bronze drache!zin called Blesko, mainly Ur'Ku
 
 ## Leadership
 

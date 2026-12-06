@@ -6,7 +6,7 @@ permalink: /magic-and-religion/
 
 ## The Siexta
 
-The principle deities of Hyluria are known as the Siexta (^Truar), or the Six
+The principal deities of Hyluria are known as the Siexta (^Truar), or the Six
 (Urman). This group name is found in all languages.
 
 The same deities appear to all races, but in the guise of their race, therefore

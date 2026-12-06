@@ -4,7 +4,7 @@ title: Races
 permalink: /races/
 ---
 
-The principle races of Hyluria
+The principal races of Hyluria
 
 {% for soc in site.races %}
 

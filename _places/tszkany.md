@@ -1,7 +1,8 @@
 ---
 layout: page
 title: Tsz!kany
-summary: Central drache!holt in the M!tep Desert. Run by blue and brass Drache.
+summary:
+  Eastern drache!holt in the M!tep Desert. Run by black and silver Drache.
 ---
 
 Tsz!kany is the east-most drache!holt in the M!tep Desert. The !holt is run by
@@ -20,7 +21,7 @@ Total population \~10,000
 ## Layout
 
 - 'The Glittering Horde' - run by Dython (black drache!zin) and Irreth (silver
-  drach!zin), is the largest inn in the !holt.
+  drache!zin), is the largest inn in the !holt.
   - Special drink: Virta - a date and An!grazi (a toxic desert lizard) spirit.
 - 'The Speared Bull', a small inn next to the Alley of Tears
 - Alley of Tears - largest street market - leads to RathKran Onyxclaw's
