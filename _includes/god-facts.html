@@ -6,7 +6,7 @@
 {%- for group in site.data.tuuks -%}{%- for tuuk in group.tuuks -%}
 {%- if tuuk.deities contains page.title -%}{%- assign devoted = devoted | push: tuuk -%}{%- endif -%}
 {%- endfor -%}{%- endfor -%}
-<aside class="god-facts">
+<aside class="fact-panel">
 <img src="{{ page.emblem | relative_url }}" alt="{{ page.emblem_alt }}">
 <dl>
 <dt>Known as</dt><dd>{{ page.summary }}</dd>

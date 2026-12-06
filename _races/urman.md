@@ -1,13 +1,24 @@
 ---
-layout: page
+layout: race
 title: Urman
 summary: Humans that inhabit the central lands
 d5e: Humans
+common_name: Humans
+group: nehwist
+order: 5
+arrived: -505HE
+homelands:
+  - { name: "Hyluria", url: "/geography/hyluria" }
+  - { name: "Tandive", url: "/geography/tandive" }
+  - { name: "Erilea", url: "/geography/erilea" }
+  - { name: "Mro'Gabtak Belt", url: "/geography/mrogabtak-belt" }
+peoples:
+  - { name: "Suuther Urman", note: "of Erilea" }
 ---
 
 > "Urmans are the most adaptable and ambitious people among the common races.
 > Whatever drives them, Urman are the innovators, the achievers, and the
-> pioneers of the worlds."
+> pioneers of the world."
 >
 > <cite>Taken from "The Races of the Spinward Marches" by Scholar Av^urel
 > Lor^kas, -13HE.</cite>

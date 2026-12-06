@@ -1,8 +1,18 @@
 ---
-layout: page
+layout: race
 title: Zwergar
-summary: Stocky mountain/hill dweller. Known for gifted metal work
+summary: Stocky mountain and hill dwellers, known for gifted metal work
 d5e: Dwarves
+common_name: Dwarves
+group: furistaz
+order: 4
+arrived: -10000HE
+homelands:
+  - { name: "Shirak Wastes", url: "/geography/shirak-wastes" }
+  - { name: "Darak Wastes", url: "/geography/darak-wastes" }
+peoples:
+  - { name: "Nordzwergar", note: "of the Shirak Wastes" }
+  - { name: "Sudzwergar", note: "of the Darak Wastes" }
 ---
 
 > "Bold and hardy, the Zwergar are known as skilled warriors, miners and workers

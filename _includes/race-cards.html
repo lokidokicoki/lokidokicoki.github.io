@@ -1,0 +1,18 @@
+{%- comment -%}
+  Cards for the races in one group (include.group), in order.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- assign races = site.races | where: "group", include.group | sort: "order" -%}
+<div class="card-grid">
+{%- for race in races -%}
+<article class="card">
+{%- if race.illustration -%}<a href="{{ race.url | relative_url }}"><img class="card-emblem" src="{{ race.illustration | relative_url }}" alt="{{ race.illustration_alt }}" loading="lazy"></a>{%- endif -%}
+<h3><a href="{{ race.url | relative_url }}">{{ race.title }}</a></h3>
+<p class="card-epithet">{{ race.common_name }}</p>
+<p class="card-summary">{{ race.summary }}</p>
+<dl>
+<dt>Homelands</dt><dd>{% for h in race.homelands %}<a href="{{ h.url | relative_url }}">{{ h.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+</dl>
+</article>
+{%- endfor -%}
+</div>
