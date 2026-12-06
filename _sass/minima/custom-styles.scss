@@ -525,3 +525,31 @@ blockquote {
     color: $brand-color;
   }
 }
+
+// Previous / next links at the foot of each session.
+.session-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: $spacing-unit * 1.5;
+  padding-top: $spacing-unit * 0.75;
+  border-top: 1px solid $brand-color-dark;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    max-width: 48%;
+  }
+
+  .session-next {
+    text-align: right;
+    margin-left: auto;
+  }
+}
+
+.session-nav-label {
+  font-size: $small-font-size;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  color: $brand-color;
+}

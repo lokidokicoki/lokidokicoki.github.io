@@ -1,0 +1,13 @@
+{%- comment -%}
+  Previous / next session links at the foot of a post.
+{%- endcomment -%}
+{%- if page.previous or page.next -%}
+<nav class="session-nav" aria-label="Sessions">
+{%- if page.previous -%}
+<a class="session-prev" href="{{ page.previous.url | relative_url }}"><span class="session-nav-label">← Previous session</span>{{ page.previous.title }}</a>
+{%- else -%}<span></span>{%- endif -%}
+{%- if page.next -%}
+<a class="session-next" href="{{ page.next.url | relative_url }}"><span class="session-nav-label">Next session →</span>{{ page.next.title }}</a>
+{%- endif -%}
+</nav>
+{%- endif -%}
