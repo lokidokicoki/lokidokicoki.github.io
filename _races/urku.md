@@ -16,7 +16,7 @@ d5e: Orcs
 Ur'Ku (or 'Orc' in Common) society is based around the clan (Tuuk) led by a
 clan head (Tuuk'Mo'Tak). Each clan is devoted to at least one deity. Warriors
 are the elite of the clan, but unlike some cultures, other callings are regarded
-with equal footing. Each clan has a clan hood or Tuuk'Grav, an urbanised
+with equal footing. Each clan has a clan hold or Tuuk'Grav, an urbanised
 settlement, usually surrounded by a handful of smaller settlements.
 
 These smaller settlements are centres of farming, mainly done by

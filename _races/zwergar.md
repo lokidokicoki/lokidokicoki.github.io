@@ -6,7 +6,7 @@ d5e: Dwarves
 ---
 
 > "Bold and hardy, the Zwergar are known as skilled warriors, miners and workers
-> of stone and metal"
+> of stone and metal."
 >
 > <cite>Taken from "The Races of the Spinward Marches" by Scholar Av^urel
 > Lor^kas, -13HE.</cite>
