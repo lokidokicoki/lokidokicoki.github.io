@@ -3,6 +3,8 @@ layout: page
 title: Cerulia
 summary: Southern polar expanse
 continent: other
+order: 2
+card_image: /assets/region-cerulia.jpg
 ---
 
 ## Summary

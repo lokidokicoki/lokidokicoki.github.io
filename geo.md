@@ -4,36 +4,51 @@ title: Geography
 permalink: /geography/
 ---
 
-There are two main continents, the Spinward Marches and the Ripwise Lands.
-These are colloquially known as the 'Spin' and the 'Rip'.
+<figure class="page-banner">
+<a href="{{ '/assets/world-map-large.jpg' | relative_url }}" title="View the full map"><img src="{{ '/assets/world-map.jpg' | relative_url }}" alt="Hand-drawn map of the world: the Spinward Marches in the west and the Ripwise Lands in the east, divided by the Strandish Ocean and the Zr^nbel Steps, with Islandia and the northern wastes above and Cerulia below"></a>
+<figcaption>The world, from "A traveller's diary by Grundel Hammerkin". Select the map to see it full size.</figcaption>
+</figure>
 
-The world map taken from "A traveller's diary by Grundel Hammerkin"
+There are two main continents, the Spinward Marches and the Ripwise Lands,
+known colloquially as the 'Spin' and the 'Rip'. Once joined by the Zr^nbel
+Bridge, they have been divided since the Great Scourge.
 
-![The World](/assets/full-world-map.jpg)
+{% assign regions = site.geography | sort: "order" %}
 
-<h2>Spinward Marches</h2>
+## The Spinward Marches
 
-{% for soc in site.geography %}
-{% if soc.continent == "spin" %}
-<h3><a href="{{ soc.url }}">{{ soc.title }}</a></h3>
-{{ soc.summary }}
-{% endif %}
-{% endfor %}
+Home to the Hylurian Empire, and to almost all of our heroes' adventures so far.
 
-<h2>Ripwise Lands</h2>
+{% assign spin = regions | where: "continent", "spin" %}
+{% include link-cards.html items=spin %}
 
-{% for soc in site.geography %}
-{% if soc.continent == "rip" %}
-<h3><a href="{{ soc.url }}">{{ soc.title }}</a></h3>
-{{ soc.summary }}
-{% endif %}
-{% endfor %}
+## The Ripwise Lands
 
-<h2>Other</h2>
+Across the Strandish Ocean, beyond the broken Steps. Little is known of them.
 
-{% for soc in site.geography %}
-{% if soc.continent == "other" %}
-<h3><a href="{{ soc.url }}">{{ soc.title }}</a></h3>
-{{ soc.summary }}
-{% endif %}
-{% endfor %}
+{% assign rip = regions | where: "continent", "rip" %}
+{% include link-cards.html items=rip %}
+
+## The Polar Wastes
+
+{% assign polar = regions | where: "continent", "other" %}
+{% include link-cards.html items=polar %}
+
+## Cities & Places
+
+{% assign places = site.places | sort: "order" %}
+
+### In Hyluria
+
+{% assign p = places | where: "region", "Hyluria" %}
+{% include link-cards.html items=p %}
+
+### In Be^lash
+
+{% assign p = places | where: "region", "Be^lash" %}
+{% include link-cards.html items=p %}
+
+### In the M!tep Desert
+
+{% assign p = places | where: "region", "M!tep Desert" %}
+{% include link-cards.html items=p %}

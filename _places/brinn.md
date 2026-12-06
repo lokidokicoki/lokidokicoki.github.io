@@ -3,6 +3,8 @@ layout: page
 title: Brinn
 summary:
   Stage coach stop  between Imperial City and the twin towns of Sim^ran & Li^rn.
+region: "Hyluria"
+order: 3
 ---
 
 ## Location

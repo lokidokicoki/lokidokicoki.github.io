@@ -3,6 +3,8 @@ layout: page
 title: Zr^nbel Steps
 summary: Archipelago leading into the Strandish Ocean
 continent: spin
+order: 9
+card_image: /assets/region-zrinbel-steps.jpg
 ---
 
 ## Summary

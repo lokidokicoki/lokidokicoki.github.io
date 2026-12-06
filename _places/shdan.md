@@ -3,6 +3,9 @@ layout: page
 title: Sh!dan
 summary:
   Western drache!holt in the M!tep Desert. Run by white and bronze Drache.
+region: "M!tep Desert"
+order: 4
+card_image: /assets/shdan.jpg
 ---
 
 <figure class="page-banner">

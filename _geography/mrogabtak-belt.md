@@ -3,6 +3,8 @@ layout: page
 title: Mro'Gabtak Belt
 summary: Straddles the Spinward Marches
 continent: spin
+order: 10
+card_image: /assets/region-mrogabtak-belt.jpg
 ---
 
 ## Summary

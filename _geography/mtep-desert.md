@@ -3,6 +3,8 @@ layout: page
 title: M!tep Desert
 summary: Large desert located in the west of the Spinward Marches
 continent: spin
+order: 7
+card_image: /assets/region-mtep-desert.jpg
 ---
 
 The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"

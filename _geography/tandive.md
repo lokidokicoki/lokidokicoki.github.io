@@ -3,6 +3,8 @@ layout: page
 title: Tandive
 summary: Second largest Urman country
 continent: spin
+order: 4
+card_image: /assets/region-tandive.jpg
 ---
 
 Tandive - taken from "A traveller's diary by Grundel Hammerkin"

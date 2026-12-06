@@ -3,6 +3,8 @@ layout: page
 title: Uzlankler
 summary: Region of the Ripwise Lands
 continent: rip
+order: 2
+card_image: /assets/region-uzlankler.jpg
 ---
 
 ## Summary

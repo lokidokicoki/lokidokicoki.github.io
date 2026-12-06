@@ -1,0 +1,14 @@
+{%- comment -%}
+  Whole-card links for a list of pages (include.items): card_image (or the
+  title's initial), title and summary. Used on the Geography page.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+<div class="card-grid card-grid-wide quick-links">
+{%- for item in include.items -%}
+<a class="card" href="{{ item.url | relative_url }}">
+{%- if item.card_image -%}<img class="card-cover" src="{{ item.card_image | relative_url }}" alt="" loading="lazy">{%- else -%}<div class="card-cover card-initial" aria-hidden="true">{{ item.title | slice: 0 }}</div>{%- endif -%}
+<h3>{{ item.title }}</h3>
+<p class="card-summary">{{ item.summary | strip_html | truncatewords: 25 }}</p>
+</a>
+{%- endfor -%}
+</div>

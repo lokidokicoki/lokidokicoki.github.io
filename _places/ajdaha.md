@@ -2,6 +2,9 @@
 layout: page
 title: Aj!daha
 summary: Southern drache!holt in the M!tep Desert. Run by red and gold Drache.
+region: "M!tep Desert"
+order: 2
+card_image: /assets/ajdaha.jpg
 ---
 
 <figure class="page-banner">

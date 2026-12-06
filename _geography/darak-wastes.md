@@ -3,6 +3,8 @@ layout: page
 title: Darak Wastes
 summary: South of Mro'Gabtak Belt and Erilea
 continent: spin
+order: 12
+card_image: /assets/region-darak-wastes.jpg
 ---
 
 ## Summary

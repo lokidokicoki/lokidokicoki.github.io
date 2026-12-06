@@ -3,6 +3,8 @@ layout: page
 title: Hyluria
 summary: Central country, home of the Imperial City of Hylur
 continent: spin
+order: 5
+card_image: /assets/region-hyluria.jpg
 ---
 
 The Hylurian Empire - taken from "A traveller's diary by Grundel Hammerkin"

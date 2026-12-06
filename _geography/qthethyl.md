@@ -3,6 +3,8 @@ layout: page
 title: Qthethyl
 summary: Southern region of the Ripwise Lands
 continent: rip
+order: 3
+card_image: /assets/region-qthethyl.jpg
 ---
 
 A dark land, rarely visited. Only rumour and mystery are known about Qthethyl
