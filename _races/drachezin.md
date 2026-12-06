@@ -51,3 +51,8 @@ and file of their armies against the other Furistaz, however, as part of The
 Sz!rz!des, they were formally recognised as a separate, independent group.
 
 The Drache!zin still revere the Drache (of any age) as demi-gods.
+
+<figure class="page-figure">
+<img src="{{ '/assets/fafnyr.jpg' | relative_url }}" alt="Faf!nyr, a six-walled sandstone city in the desert, with a blue dragon on its highest tower and a brass dragon overhead">
+<figcaption><a href="{{ '/places/fafnyr' | relative_url }}">Faf!nyr</a>, the central drache!holt of the M!tep Desert.</figcaption>
+</figure>

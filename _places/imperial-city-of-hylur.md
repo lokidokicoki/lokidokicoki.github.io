@@ -7,6 +7,11 @@ summary:
   citadel and is easily the tallest building in all of Hyluria.
 ---
 
+<figure class="page-banner">
+<img src="{{ '/assets/hylur.jpg' | relative_url }}" alt="An aerial view of the Imperial City of Hylur: a round walled city cut into six districts around a tall white spire, in the bow of a river crossed by a chain of fortified islets">
+<figcaption>The Imperial City of Hylur, with the Spire at its heart and the Eels to the south.</figcaption>
+</figure>
+
 ## Location
 
 Nestled in the bow of the K^ren River, the Imperial city of Hylur is an
