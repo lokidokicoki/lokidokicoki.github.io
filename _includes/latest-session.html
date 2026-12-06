@@ -1,0 +1,14 @@
+{%- comment -%}
+  The newest session, with its opening lines (the text after its first
+  "Date" heading).
+{%- endcomment -%}
+{%- assign post = site.posts.first -%}
+{%- assign number = post.slug | remove: "session-" -%}
+{%- assign parts = post.content | split: "</h2>" -%}
+{%- if parts.size > 1 -%}{%- assign opening = parts[1] -%}{%- else -%}{%- assign opening = post.content -%}{%- endif -%}
+<article class="latest-session">
+<p class="latest-label">Latest session · Session {{ number }} · {{ post.date | date: "%-d %B %Y" }}</p>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+<p>{{ opening | strip_html | truncatewords: 60 }}</p>
+<p><a href="{{ post.url | relative_url }}">Read on…</a></p>
+</article>

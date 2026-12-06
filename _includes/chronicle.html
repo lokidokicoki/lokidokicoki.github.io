@@ -1,0 +1,31 @@
+{%- comment -%}
+  Every session, grouped by the story arcs in _data/arcs.yml. Sessions not
+  yet in an arc are listed first, under "Latest".
+{%- endcomment -%}
+{%- assign listed = "|" -%}
+{%- for arc in site.data.arcs -%}{%- for n in arc.sessions -%}
+{%- assign listed = listed | append: "session-" | append: n | append: "|" -%}
+{%- endfor -%}{%- endfor -%}
+{%- assign loose = "" | split: "" -%}
+{%- for post in site.posts -%}
+{%- assign key = "|" | append: post.slug | append: "|" -%}
+{%- unless listed contains key -%}{%- assign loose = loose | push: post -%}{%- endunless -%}
+{%- endfor -%}
+{%- if loose.size > 0 -%}
+<h3 class="arc-title">Latest</h3>
+<ol class="arc-sessions">
+{%- for post in loose -%}
+<li><span class="arc-number">{{ post.slug | remove: "session-" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="arc-date">{{ post.date | date: "%b %Y" }}</span></li>
+{%- endfor -%}
+</ol>
+{%- endif -%}
+{%- for arc in site.data.arcs -%}
+<h3 class="arc-title">{{ arc.name }}</h3>
+<ol class="arc-sessions">
+{%- for n in arc.sessions -%}
+{%- assign slug = "session-" | append: n -%}
+{%- assign post = site.posts | where: "slug", slug | first -%}
+{%- if post -%}<li><span class="arc-number">{{ n }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="arc-date">{{ post.date | date: "%b %Y" }}</span></li>{%- endif -%}
+{%- endfor -%}
+</ol>
+{%- endfor -%}
