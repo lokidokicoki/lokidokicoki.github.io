@@ -1,0 +1,20 @@
+{%- comment -%}
+  Renders the Tuuk cards from _data/tuuks.yml. Output is kept free of blank
+  lines and indentation so Markdown passes it through as raw HTML.
+{%- endcomment -%}
+{%- for group in site.data.tuuks -%}
+<h3 class="tuuk-region">{% if group.url %}<a href="{{ group.url | relative_url }}">{{ group.region }}</a>{% else %}{{ group.region }}{% endif %}</h3>
+<div class="tuuk-grid">
+{%- for tuuk in group.tuuks -%}
+<article class="tuuk-card">
+<img src="{{ tuuk.banner | relative_url }}" alt="Banner of {{ tuuk.name }}" loading="lazy">
+<h4>{{ tuuk.name }}</h4>
+<dl>
+<dt>Tuuk'Grav</dt><dd>{% for seat in tuuk.seats %}<a href="{{ seat.url | relative_url }}">{{ seat.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+{%- if tuuk.callings -%}<dt>Callings</dt><dd>{{ tuuk.callings }}</dd>{%- endif -%}
+<dt>Devoted to</dt><dd>{% for d in tuuk.deities %}<a href="{{ '/gods/' | append: d | downcase | relative_url }}">{{ d }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+</dl>
+</article>
+{%- endfor -%}
+</div>
+{%- endfor -%}
