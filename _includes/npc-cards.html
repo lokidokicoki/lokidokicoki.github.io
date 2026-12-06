@@ -1,0 +1,22 @@
+{%- comment -%}
+  Dramatis personae cards from _data/npcs.yml, one grid per group.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- for group in site.data.npcs -%}
+<h2>{{ group.group }}</h2>
+<div class="card-grid">
+{%- for npc in group.people -%}
+<article class="card hero-card" id="{{ npc.name | slugify }}">
+{%- if npc.portrait -%}<a href="{{ npc.portrait_large | default: npc.portrait | relative_url }}" title="View the full portrait"><img class="card-plate" src="{{ npc.portrait | relative_url }}" alt="Portrait of {{ npc.name }}"></a>{%- else -%}<div class="hero-portrait hero-initial" aria-hidden="true">{{ npc.name | slice: 0 }}</div>{%- endif -%}
+<h3>{{ npc.name }}</h3>
+<p class="card-epithet">{{ npc.role }}</p>
+<p class="card-summary">{{ npc.notes }}</p>
+<dl>
+{%- if npc.race -%}<dt>Race</dt><dd><a href="{{ npc.race.url | relative_url }}">{{ npc.race.name }}</a></dd>{%- endif -%}
+<dt>Found</dt><dd>{% if npc.where.url %}<a href="{{ npc.where.url | relative_url }}">{{ npc.where.name }}</a>{% else %}{{ npc.where.name }}{% endif %}</dd>
+{%- if npc.first_met -%}{%- assign slug = "session-" | append: npc.first_met -%}{%- assign post = site.posts | where: "slug", slug | first -%}{%- if post -%}<dt>First met</dt><dd><a href="{{ post.url | relative_url }}">Session {{ npc.first_met }}</a></dd>{%- endif -%}{%- endif -%}
+</dl>
+</article>
+{%- endfor -%}
+</div>
+{%- endfor -%}
