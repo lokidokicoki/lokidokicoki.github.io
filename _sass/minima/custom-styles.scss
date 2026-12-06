@@ -557,3 +557,17 @@ blockquote {
 .page-figure-small {
   max-width: 420px;
 }
+
+// Card placeholder for a page with no picture yet.
+.card .card-initial {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 140px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 3.5rem;
+  color: $site-title-color;
+  background-color: darken($background-color, 2%);
+  border-bottom: 1px solid $brand-color-dark;
+}

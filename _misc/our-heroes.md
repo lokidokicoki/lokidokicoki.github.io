@@ -2,6 +2,9 @@
 layout: page
 title: Our Heroes
 summary: The brave adventurers currently causing trouble in Hyluria
+group: party
+order: 1
+card_image: /assets/party.jpg
 ---
 
 The brave (and occasionally competent) adventurers currently causing trouble in

@@ -4,8 +4,17 @@ title: Miscellaneous
 permalink: /misc/
 ---
 
-{% for item in site.misc %}
+Everything else worth writing down: who's who, what the party owns, how the
+money works, and the rules of the most complicated game in Hyluria.
 
-<h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
-{{ item.summary }}
-{% endfor %}
+## The Party
+
+{% include misc-cards.html group="party" %}
+
+## The World
+
+{% include misc-cards.html group="world" %}
+
+## Diversions
+
+{% include misc-cards.html group="diversions" %}
