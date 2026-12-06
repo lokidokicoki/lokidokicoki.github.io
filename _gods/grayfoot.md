@@ -7,6 +7,9 @@ siexta: Leaf fall
 patrons: Rangers and, on occasion, Rogues
 emblem: /assets/grayfoot-emblem.png
 emblem_alt: The Tracks of Grayfoot, three paw prints in a temple flagstone
+portrait_medium: /assets/grayfoot-portrait-medium.jpg
+portrait_large: /assets/grayfoot-portrait-large.jpg
+portrait_alt: "Grayfoot in a temple fresco: a hooded hunter in leather and a grey-green cloak with a longbow, paw prints in his halo"
 ---
 
 ## Nature

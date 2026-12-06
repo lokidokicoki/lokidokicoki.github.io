@@ -2,4 +2,10 @@
 layout: page
 ---
 {% include god-facts.html %}
+{%- if page.portrait_large -%}
+<figure class="side-plate side-plate-flow">
+<a href="{{ page.portrait_large | relative_url }}" title="View the full fresco"><img src="{{ page.portrait_medium | relative_url }}" alt="{{ page.portrait_alt }}"></a>
+<figcaption>{{ page.title }}, from a temple fresco.</figcaption>
+</figure>
+{%- endif -%}
 {{ content }}

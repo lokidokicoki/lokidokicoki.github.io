@@ -296,8 +296,8 @@ blockquote {
   border-radius: 3px;
 }
 
-// Large race plate beside the text on race pages.
-.race-plate {
+// Large plate or portrait beside the text on race and god pages.
+.side-plate {
   float: right;
   width: 320px;
   margin: 0 0 $spacing-unit * 0.75 $spacing-unit;
@@ -333,10 +333,11 @@ blockquote {
   clear: both;
 }
 
-// Headings and full-width pictures start below a floated plate.
-.race-plate ~ h2,
-.race-plate ~ p:has(> img),
-.race-plate ~ .page-figure {
+// Headings and full-width pictures start below a floated plate (god pages
+// let their short sections flow beside the portrait instead).
+.side-plate:not(.side-plate-flow) ~ h2,
+.side-plate ~ p:has(> img),
+.side-plate ~ .page-figure {
   clear: both;
 }
 
@@ -361,4 +362,9 @@ blockquote {
     font-style: italic;
     color: $brand-color;
   }
+}
+
+// Section headings beside a portrait shouldn't add a gap at the top.
+.side-plate-flow + h2 {
+  margin-top: 0;
 }

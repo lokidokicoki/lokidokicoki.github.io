@@ -7,6 +7,9 @@ siexta: Reaping
 patrons: Fighters and Barbarians
 emblem: /assets/krayvax-emblem.png
 emblem_alt: The Fist of KrayVax, an armoured gauntlet before a shield with crossed axe and hammer
+portrait_medium: /assets/krayvax-portrait-medium.jpg
+portrait_large: /assets/krayvax-portrait-large.jpg
+portrait_alt: "KrayVax in a temple fresco: a tall armoured warrior woman in an iron helm with long braids, holding a war hammer, her shield at her side and a fist in her halo"
 ---
 
 ## Nature
