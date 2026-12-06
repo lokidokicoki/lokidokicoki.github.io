@@ -66,3 +66,20 @@ h1, h2, h3, h4, h5, h6,
 .site-header {
   border-top: 5px solid $site-title-color;
 }
+
+// d20 and logo beside the site title.
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-logo {
+  width: 40px;
+  height: 40px;
+}
+
+// Extra space between the second mark and the title text.
+.site-logo + .site-logo {
+  margin-right: 4px;
+}
