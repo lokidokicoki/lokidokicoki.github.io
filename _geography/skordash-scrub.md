@@ -14,8 +14,8 @@ The Skor'Dash Scrub - taken from "A traveller's diary by Grundel Hammerkin"
 - History:
 - Inhabitants: [Ur'Ku](/races/urku) and [Khob'Linn](/races/khoblinn)
 - A hodgepodge of clans with no clear leader. Khob'Linn are servants to the
-  Ur'Ku, either in their clans or separate hamlets. Collections of small
-  holdings with palisade walls to denote a clan leaders enclave
+  Ur'Ku, either in their clans or separate hamlets. A clan leader's enclave is
+  marked by a cluster of small holdings within a palisade wall.
 
 ### Location
 

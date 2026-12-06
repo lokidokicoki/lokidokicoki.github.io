@@ -33,14 +33,14 @@ The city is split into six Hexants, each dedicated to one of the Six. A ring
 road separates the inner fortress and wards from the outer wards and the walls.
 
 The entrances into the city are through arches in the walls. The walls
-themselves are much thicker than those of the Imperial City. The hub-bub of a
-lively city rolls over you. Less busy than the Imperial City. The city guard
-here are more heavily armed and armoured than in the Imperial City.
+themselves are much thicker than those of the Imperial City. The hubbub of a
+lively city rolls over you, though it is less busy than the Imperial City. The
+city guard here are more heavily armed and armoured than in the Imperial City.
 
 Above all the noise you hear a cry of 'Kebab on a stick, rabbit rissoles in a
-bun, honest meat patties!' Thin man, with a tray of mystery delights round his
-neck. Front is covered in grease. 'Selling meself short' Grabbler, "and that's
-selling meself short!"
+bun, honest meat patties!' It comes from a thin man with a tray of mystery
+delights hung round his neck, his front covered in grease. This is
+'Selling-meself-short' Grabbler, "and that's selling meself short!"
 
 ### The Outer wards
 

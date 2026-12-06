@@ -14,7 +14,8 @@ The Le'She Scrub - taken from "A traveller's diary by Grundel Hammerkin"
 History: settled in -????HE
 
 - Principal inhabitants: [Sudhz Ur'Ku](/races/urku)
-- Description: think Aussie outback, desert with a few trees and hills.
+- Description: a vast, sun-scorched expanse of red earth and dry scrub, broken
+  only by the odd stand of hardy trees and low, weathered hills.
 
 ### Location
 
@@ -30,7 +31,8 @@ History: settled in -????HE
 - Tuuk'Grav of the Voice of the Storm.
 - North-east coastal settlement.
 - Fishing, merchants
-- Think Essaouira
+- A windswept harbour town of whitewashed walls and blue shutters, behind sturdy
+  sea walls, smelling of salt and fish.
 
 ### Mo'Kan
 
@@ -41,7 +43,8 @@ History: settled in -????HE
 
 - Tuuk'Grav of the Broken Arrow
 - North-west
-- Some Silva^truar, some Urman. Think New Marrakesh, classy open markets.
+- Some Silva^truar, some Urman.
+- Prosperous and elegant, famed for its grand open-air markets.
 
 ### Gre'Thor
 
@@ -54,7 +57,8 @@ History: settled in -????HE
 - Tuuk'Grav of the Jackal's Paw
 - Central
 - Acts as an overland trade hub between Ki'Poh and Per^doth to the north.
-- Also like marrakesh, but the seedy side
+- Its markets rival Ko'Tak's, but with a seedier side: winding back alleys,
+  cutpurses and goods of uncertain origin.
 
 ## Features
 

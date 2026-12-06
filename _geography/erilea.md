@@ -10,7 +10,8 @@ continent: spin
 
 - History: settled in -???HE
 - Principal inhabitants: [Suuther Urman](/races/urman)
-- Description: Think Jordan
+- Description: dry, rocky uplands cut by deep red sandstone canyons, with green
+  river valleys and ancient cities carved into the cliff faces.
 
 ### Location
 

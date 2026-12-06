@@ -11,7 +11,8 @@ continent: spin
   Ripwise Lands. During the Great Scourge, the Bridge was shattered into the
   Steps, separating the Spin and the Rip.
 - Also known as the Razorback to the Erileans.
-- Description: Archipelago, Think Tenerife, Gibraltar etc
+- Description: an archipelago of steep volcanic islands and sheer limestone
+  rocks rising out of the sea.
 
 ### Location
 

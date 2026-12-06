@@ -15,7 +15,7 @@ The Kal^verthian Forest taken from "A traveller's diary by Grundel Hammerkin"
 - Principal inhabitants: [Drya^tru](/races/truar)
 - Description: dense, deciduous in the south, progressively coniferous in the
   north. The elves live in grand tree houses in the canopy of the giant trees.
-  Those in the north are hardier than their southern cousins. Good hunters.
+  Those in the north are hardier than their southern cousins, and fine hunters.
 
 ### Location
 
