@@ -41,3 +41,8 @@ They have settled the following lands:
 - [Erilea](/geography/erilea)
 - [Hyluria](/geography/hyluria)
 - [Mro'Gabtak belt](/geography/mrogabtak-belt)
+
+<figure class="page-figure">
+<img src="{{ '/assets/hylur.jpg' | relative_url }}" alt="An aerial view of the Imperial City of Hylur: a round walled city cut into six districts around a tall white spire, in the bow of a river crossed by a chain of fortified islets">
+<figcaption>The <a href="{{ '/places/imperial-city-of-hylur' | relative_url }}">Imperial City of Hylur</a>, heart of the Urman empire.</figcaption>
+</figure>
