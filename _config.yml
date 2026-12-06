@@ -31,7 +31,8 @@ github_username:  lokidokicoki
 # Build settings
 markdown: GFM
   #remote_theme: pages-themes/merlot@v0.2.0
-theme: minima
+# minima 3 isn't released as a gem, so pull it from GitHub, pinned to a commit
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 plugins:
   - jekyll-feed
   - jekyll-remote-theme
@@ -39,6 +40,10 @@ plugins:
 
 minima:
   skin: dark
+  social_links:
+    - title: lokidokicoki on GitHub
+      icon: github
+      url: "https://github.com/lokidokicoki"
 
 collections:
   races:
