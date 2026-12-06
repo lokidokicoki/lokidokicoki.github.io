@@ -8,6 +8,10 @@ group: kin
 order: 6
 homelands:
   - { name: "Skor'Dash Scrub", url: "/geography/skordash-scrub" }
+illustration: /assets/khoblinn-plate.jpg
+illustration_large: /assets/khoblinn-plate-large.jpg
+illustration_medium: /assets/khoblinn-plate-medium.jpg
+illustration_alt: "A crouching Khob'Linn scout in patched leathers with a short bow, from a scholar's illustrated plate"
 ---
 
 > "Khob'Linn are small, black-hearted humanoids that lair in despoiled dungeons

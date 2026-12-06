@@ -13,6 +13,10 @@ homelands:
 peoples:
   - { name: "Silva^truar", note: "of Be^lash" }
   - { name: "Drya^truar", note: "of the Kal^verthian Forest" }
+illustration: /assets/truar-plate.jpg
+illustration_large: /assets/truar-plate-large.jpg
+illustration_medium: /assets/truar-plate-medium.jpg
+illustration_alt: "A ^Truar with long silver hair and a circlet of leaves, in grey-green robes, playing a lute, from a scholar's illustrated plate"
 ---
 
 > The ^Truar are a magical people of otherworldly grace, living in the world but
@@ -32,4 +36,7 @@ Spinward Marches; [Be^lash](/geography/belash) in the East and the
 They still travel the world, enclaves exist in most of the larger cities and
 towns throughout Hylur.
 
-![Per^doth](/assets/peridoth-belash.jpg)
+<figure class="page-figure">
+<img src="{{ '/assets/peridoth-belash.jpg' | relative_url }}" alt="The towers and tree-houses of Per^doth">
+<figcaption><a href="{{ '/places/per-doth' | relative_url }}">Per^doth</a>, the southern capital of Be^lash.</figcaption>
+</figure>

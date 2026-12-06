@@ -1,9 +1,8 @@
 {%- comment -%}
   Fact panel at the top of a race page, from the page's front matter.
-  The illustration is optional.
+  The illustration is shown beside the text by the race layout.
 {%- endcomment -%}
 <aside class="fact-panel">
-{%- if page.illustration -%}<img src="{{ page.illustration | relative_url }}" alt="{{ page.illustration_alt }}">{%- endif -%}
 <dl>
 <dt>In Common</dt><dd>{{ page.common_name }}</dd>
 <dt>Plays as (5e)</dt><dd>{{ page.d5e }}</dd>
