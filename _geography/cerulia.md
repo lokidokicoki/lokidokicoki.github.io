@@ -2,6 +2,7 @@
 layout: page
 title: Cerulia
 summary: Southern polar expanse
+continent: other
 ---
 
 ## Summary
@@ -10,7 +11,8 @@ Very little is known about Cerulia...
 
 ### Location
 
-- To the north; [Darak Wastes](/geography/darak-wastes)
-- To the south; ...
-- To the east; ...
-- To the west; ...
+- To the north; [Darak Wastes](/geography/darak-wastes) and, far to the east,
+  [Qthethyl](/geography/qthethyl)
+- To the south; uncharted ice, as far as anyone knows
+- To the east; uncharted ice, as far as anyone knows
+- To the west; uncharted ice, as far as anyone knows

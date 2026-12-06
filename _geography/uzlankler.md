@@ -16,5 +16,5 @@ A dangerous place.... Very dangerous.
 
 - To the north; [Xindao](/geography/xindao)
 - To the south; [Qthethyl](/geography/qthethyl)
-- To the east; ???
+- To the east; uncharted
 - To the west; Strandish Ocean

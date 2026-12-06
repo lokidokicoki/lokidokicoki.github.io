@@ -13,5 +13,5 @@ Very little is known about Xindao..
 
 - To the north; [Shirak Wastes](/geography/shirak-wastes)
 - To the south; [Uzlankler](/geography/uzlankler)
-- To the east; ???
+- To the east; uncharted
 - To the west; Strandish Ocean

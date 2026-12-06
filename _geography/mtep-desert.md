@@ -11,7 +11,7 @@ The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"
 
 ## Summary
 
-- History: settled in ??? HE
+- History: settled in -4000HE, when the Furistaz separated after their war
 - Inhabitants: [Drache!zin](/races/drachezin) and Drache
 - Description: endless dunes and sun-baked rock, scattered with oases and
   Drache!holts (major cities)

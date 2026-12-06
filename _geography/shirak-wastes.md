@@ -16,12 +16,10 @@ continent: spin
 - To the north; [Islandia](/geography/islandia)
 - To the south; [Kal^verthian Forest](/geography/kalverthian-forest) and
   [Skor'Dash Scrub](/geography/skordash-scrub)
-- To the east; ...
-- To the west; ...
+- To the east; the Strandish Ocean
+- To the west; the Bli'Karur Ocean
 
 ## Places of note
-
-TBD
 
 ### Obsidanes Gata
 

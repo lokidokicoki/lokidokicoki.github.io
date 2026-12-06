@@ -16,6 +16,14 @@ continent: spin
 
 ### Location
 
+- To the north; [Be^lash](/geography/belash)
+- To the south; the Strandish Ocean
+- To the east; the Strandish Ocean, and far beyond,
+  [Uzlankler](/geography/uzlankler)
+- To the west; [Le'She Scrub](/geography/leshe-scrub) and the
+  [Mro'Gabtak Belt](/geography/mrogabtak-belt)
+
 ## Places of note
 
-TBD
+Grundel Hammerkin's diary is silent on the settlements here. Perhaps the next
+edition will say more.

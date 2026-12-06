@@ -7,7 +7,7 @@ continent: spin
 
 ## Summary
 
-- History: settled in -???HE
+- History: settled in -4000HE, when the Furistaz separated after their war
 - Principal inhabitants: [Sudzwergar](/races/zwergar)
 - Description: Mountainous, icy, snowy
 
