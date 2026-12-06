@@ -11,7 +11,7 @@ The Skor'Dash Scrub - taken from "A traveller's diary by Grundel Hammerkin"
 
 ## Summary
 
-- History:
+- History: settled in -4000HE, when the Furistaz separated after their war
 - Inhabitants: [Ur'Ku](/races/urku) and [Khob'Linn](/races/khoblinn)
 - A hodgepodge of clans with no clear leader. Khob'Linn are servants to the
   Ur'Ku, either in their clans or separate hamlets. A clan leader's enclave is

@@ -8,7 +8,8 @@ continent: spin
 
 ## Summary
 
-- History: settled in -???HE
+- History: colonised by Urman heading south from Tandive, some time after
+  -434HE
 - Principal inhabitants: [Suuther Urman](/races/urman)
 - Description: dry, rocky uplands cut by deep red sandstone canyons, with green
   river valleys and ancient cities carved into the cliff faces.
@@ -23,4 +24,5 @@ continent: spin
 
 ## Places of note:
 
-TBD
+Grundel Hammerkin's diary is silent on the settlements here. Perhaps the next
+edition will say more.

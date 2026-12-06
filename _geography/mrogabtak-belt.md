@@ -23,4 +23,5 @@ continent: spin
 
 ## Places of note
 
-TBD
+Grundel Hammerkin's diary is silent on the settlements here. Perhaps the next
+edition will say more.

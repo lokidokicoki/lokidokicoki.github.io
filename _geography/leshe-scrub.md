@@ -11,8 +11,7 @@ The Le'She Scrub - taken from "A traveller's diary by Grundel Hammerkin"
 
 ## Summary
 
-History: settled in -????HE
-
+- History: settled in -4000HE, when the Furistaz separated after their war
 - Principal inhabitants: [Sudhz Ur'Ku](/races/urku)
 - Description: a vast, sun-scorched expanse of red earth and dry scrub, broken
   only by the odd stand of hardy trees and low, weathered hills.
@@ -62,10 +61,9 @@ History: settled in -????HE
 
 ## Features
 
-### Hut Suv'l
+Grundel Hammerkin marked these on his map, but left no notes on any of them:
 
-### Lake N'gene
-
-### River Ty
-
-### Bl'qah Oasis
+- Hut Suv'l
+- Lake N'gene
+- River Ty
+- Bl'qah Oasis

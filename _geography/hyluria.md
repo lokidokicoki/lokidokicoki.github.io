@@ -11,7 +11,8 @@ The Hylurian Empire - taken from "A traveller's diary by Grundel Hammerkin"
 
 ## Summary
 
-- History: settled in -???HE
+- History: settled by the Urman after their arrival in -505HE. The Hylurian
+  Empire was founded in 0HE
 - Principal inhabitants: [Urman](/races/urman)
 
 ### Location
