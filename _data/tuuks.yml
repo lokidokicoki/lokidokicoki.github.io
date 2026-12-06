@@ -1,0 +1,63 @@
+# Ur'Ku clans (Tuuks), shown as cards on the Ur'Ku page.
+# deities are matched to /gods/<name in lower case>.
+- region: Skor'Dash Scrub
+  url: /geography/skordash-scrub
+  tuuks:
+    - name: The Whispering Eye
+      banner: /assets/whispering-eye-banner.png
+      seats:
+        - { name: "Gre'Tak", url: "/geography/skordash-scrub#gretak" }
+      callings: Scholars and mages
+      deities: [Althwinn, Sibelius]
+    - name: Razor Fang
+      banner: /assets/razor-fang-banner.png
+      seats:
+        - { name: "Shri'Vak", url: "/geography/skordash-scrub#shrivak" }
+      callings: Warriors and rangers
+      deities: [KrayVax, Grayfoot]
+    - name: Hounds of Sto'Vo'Kor
+      banner: /assets/hounds-of-stovokor-banner.png
+      seats:
+        - { name: "Kah'Lesh", url: "/geography/skordash-scrub#kahlesh" }
+      callings: Warriors
+      deities: [KrayVax]
+    - name: Bloodied Claw
+      banner: /assets/bloodied-claw-banner.png
+      seats:
+        - { name: "Fah'Khan", url: "/geography/skordash-scrub#fahkhan" }
+      callings: Warriors and priests
+      deities: [KrayVax, Rakshi]
+
+- region: Le'She Scrub
+  url: /geography/leshe-scrub
+  tuuks:
+    - name: Scorching Sun
+      banner: /assets/scorching-sun-banner.png
+      seats:
+        - { name: "Mo'Kan", url: "/geography/leshe-scrub#mokan" }
+      deities: [KrayVax]
+    - name: Voice of the Storm
+      banner: /assets/voice-of-the-storm-banner.png
+      seats:
+        - { name: "Ki'Poh", url: "/geography/leshe-scrub#kipoh" }
+      deities: [Grayfoot]
+    - name: Jackal's Paw
+      banner: /assets/jackals-paw-banner.png
+      seats:
+        - { name: "Dar'Sek", url: "/geography/leshe-scrub#darsek" }
+      deities: [Mendel]
+    - name: Broken Arrow
+      banner: /assets/broken-arrow-banner.png
+      seats:
+        - { name: "Ko'Tak", url: "/geography/leshe-scrub#kotak" }
+      deities: [Althwinn]
+
+- region: Both Scrubs
+  tuuks:
+    - name: Sons of Feh'Kir
+      banner: /assets/sons-of-fehkir-banner.png
+      seats:
+        - { name: "Ik'Ran", url: "/geography/skordash-scrub#ikran" }
+        - { name: "Gre'Thor", url: "/geography/leshe-scrub#grethor" }
+      callings: Outcasts shunned by the other clans; warriors, thieves and raiders
+      deities: [Mendel, KrayVax]
