@@ -7,6 +7,9 @@ siexta: Deep Winter
 patrons: Paladins, Fighters and Clerics
 emblem: /assets/althwinn-emblem.png
 emblem_alt: The Glyph of Althwinn, inlaid in pearl and onyx on an offering box
+portrait_medium: /assets/althwinn-portrait-medium.jpg
+portrait_large: /assets/althwinn-portrait-large.jpg
+portrait_alt: "Althwinn in a temple fresco: a tall figure in grey robes and a wide-brimmed hat, leaning on a black staff, face in shadow"
 ---
 
 ## Nature

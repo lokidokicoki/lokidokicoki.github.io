@@ -7,6 +7,9 @@ siexta: Flowering
 patrons: Clerics, Druids and Monks
 emblem: /assets/rakshi-emblem.png
 emblem_alt: The Staff of Rakshi, entwined with a flowering vine
+portrait_medium: /assets/rakshi-portrait-medium.jpg
+portrait_large: /assets/rakshi-portrait-large.jpg
+portrait_alt: "Rakshi in a temple fresco: a stooped figure in a hooded green robe with a flowering staff, one hand held out in welcome"
 ---
 
 ## Nature

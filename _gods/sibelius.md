@@ -7,6 +7,9 @@ siexta: Enlightenment
 patrons: Mages, Wizards and Warlocks
 emblem: /assets/sibelius-emblem.png
 emblem_alt: The Flame of Sibelius, a silver altar ornament holding a pale blue fire
+portrait_medium: /assets/sibelius-portrait-medium.jpg
+portrait_large: /assets/sibelius-portrait-large.jpg
+portrait_alt: "Sibelius in a temple fresco: a thin old wizard in a starry blue robe and pointed hat, face in shadow, a pale blue flame in his halo"
 ---
 
 ## Nature

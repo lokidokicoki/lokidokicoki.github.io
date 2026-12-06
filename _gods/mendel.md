@@ -6,6 +6,9 @@ order: 4
 siexta: Joy
 emblem: /assets/mendel-emblem.png
 emblem_alt: The Eye of Mendel scratched into a stone wall beside a rope and a coin purse
+portrait_medium: /assets/mendel-portrait-medium.jpg
+portrait_large: /assets/mendel-portrait-large.jpg
+portrait_alt: "Mendel in a temple fresco: a jester in red, gold and green motley playing a lute, face in shadow"
 ---
 
 ## Nature
