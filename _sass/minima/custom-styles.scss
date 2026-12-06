@@ -101,20 +101,20 @@ blockquote {
   }
 }
 
-// Tuuk cards on the Ur'Ku page.
+// Card grids (Tuuks on the Ur'Ku page, the Six on Magic & Religion).
 .tuuk-region {
   margin-top: $spacing-unit;
   color: $site-title-color;
 }
 
-.tuuk-grid {
+.card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
   gap: 16px;
   margin-bottom: $spacing-unit;
 }
 
-.tuuk-card {
+.card {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -171,5 +171,91 @@ blockquote {
 @media screen and (max-width: 400px) {
   .site-logo:first-of-type {
     display: none;
+  }
+}
+
+// The Six: wider cards, emblem images, epithets.
+.card-grid-wide {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.card {
+  h3 {
+    margin: 0 0 4px;
+    font-size: 1.2rem;
+
+    a, a:visited {
+      color: $site-title-color;
+    }
+  }
+
+  img.card-emblem {
+    height: 150px;
+    width: 100%;
+    object-fit: contain;
+  }
+}
+
+.card-epithet {
+  margin: 0 0 6px;
+  font-style: italic;
+  font-size: $small-font-size;
+}
+
+// Fact panel at the top of each god page.
+.god-facts {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: $spacing-unit;
+  padding: 16px 20px;
+  background-color: lighten($background-color, 3%);
+  border: 1px solid $brand-color-dark;
+  border-radius: 6px;
+
+  img {
+    flex: 0 0 auto;
+    width: 200px;
+    max-height: 220px;
+    object-fit: contain;
+  }
+
+  dl {
+    margin: 0;
+  }
+
+  dt {
+    color: $brand-color;
+    font-variant: small-caps;
+    letter-spacing: 0.05em;
+  }
+
+  dd {
+    margin: 0 0 8px;
+  }
+
+  @include media-query($on-palm) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+// Wide header image, e.g. the fresco of the Six.
+.page-banner {
+  margin: 0 0 $spacing-unit;
+
+  img {
+    width: 100%;
+    height: auto;
+    border: 1px solid $brand-color-dark;
+    border-radius: 6px;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    font-size: $small-font-size;
+    font-style: italic;
+    color: $brand-color;
+    text-align: center;
   }
 }

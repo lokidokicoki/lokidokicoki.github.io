@@ -1,0 +1,18 @@
+{%- comment -%}
+  Cards for the Six on the Magic & Religion page, in Siexta order.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- assign gods = site.gods | sort: "order" -%}
+<div class="card-grid card-grid-wide">
+{%- for god in gods -%}
+<article class="card">
+<a href="{{ god.url | relative_url }}"><img class="card-emblem" src="{{ god.emblem | relative_url }}" alt="{{ god.emblem_alt }}" loading="lazy"></a>
+<h3><a href="{{ god.url | relative_url }}">{{ god.title }}</a></h3>
+<p class="card-epithet">{{ god.summary }}</p>
+<dl>
+<dt>Siexta</dt><dd>{{ god.siexta }}</dd>
+{%- if god.patrons -%}<dt>Patron of</dt><dd>{{ god.patrons }}</dd>{%- endif -%}
+</dl>
+</article>
+{%- endfor -%}
+</div>
