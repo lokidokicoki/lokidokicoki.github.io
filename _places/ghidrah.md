@@ -5,6 +5,11 @@ summary:
   Northern drache!holt in the M!tep Desert. Run by green and copper Drache.
 ---
 
+<figure class="page-banner">
+<img src="{{ '/assets/ghidrah.jpg' | relative_url }}" alt="Ghi!drah seen from above: a six-walled city of copper domes and hanging gardens, with a green dragon along the wall and a copper dragon on the highest dome, farmland beyond">
+<figcaption>Ghi!drah, the northernmost drache!holt, where the desert gives way to farmland.</figcaption>
+</figure>
+
 Ghi!drah is the north-most drache!holt in the M!tep Desert. The !holt is run by
 green and copper Drache.
 
