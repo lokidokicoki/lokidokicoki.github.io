@@ -14,6 +14,10 @@ homelands:
   - { name: "Mro'Gabtak Belt", url: "/geography/mrogabtak-belt" }
 peoples:
   - { name: "Suuther Urman", note: "of Erilea" }
+illustration: /assets/urman-plate.jpg
+illustration_large: /assets/urman-plate-large.jpg
+illustration_medium: /assets/urman-plate-medium.jpg
+illustration_alt: "An Urman traveller in a wool cloak, with a walking staff, satchel and book, from a scholar's illustrated plate"
 ---
 
 > "Urmans are the most adaptable and ambitious people among the common races.

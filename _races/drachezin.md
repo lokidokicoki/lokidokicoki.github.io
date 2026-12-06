@@ -11,6 +11,10 @@ homelands:
   - { name: "M!tep Desert", url: "/geography/mtep-desert" }
 peoples:
   - { name: "Chromatic and metallic", note: "by the colour of the Drache they descend from" }
+illustration: /assets/drachezin-plate.jpg
+illustration_large: /assets/drachezin-plate-large.jpg
+illustration_medium: /assets/drachezin-plate-medium.jpg
+illustration_alt: "A Drache!zin ranger with bronze scales, desert leathers and a longbow, from a scholar's illustrated plate"
 ---
 
 > The Drache!zin look very much like Drache standing erect in humanoid form,

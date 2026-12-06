@@ -285,3 +285,80 @@ blockquote {
     margin: 0;
   }
 }
+
+// Race plates: parchment illustrations from the scholar's book.
+.card img.card-plate {
+  height: 220px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border: 1px solid $brand-color-dark;
+  border-radius: 3px;
+}
+
+// Large race plate beside the text on race pages.
+.race-plate {
+  float: right;
+  width: 320px;
+  margin: 0 0 $spacing-unit * 0.75 $spacing-unit;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid $brand-color-dark;
+    border-radius: 3px;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    font-size: $small-font-size;
+    font-style: italic;
+    color: $brand-color;
+    text-align: center;
+  }
+
+  @include media-query($on-palm) {
+    float: none;
+    width: auto;
+    max-width: 320px;
+    margin: 0 auto $spacing-unit;
+  }
+}
+
+// Keep the next section clear of a floated plate.
+.post-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+// Headings and full-width pictures start below a floated plate.
+.race-plate ~ h2,
+.race-plate ~ p:has(> img),
+.race-plate ~ .page-figure {
+  clear: both;
+}
+
+// A captioned picture in the page body, centred.
+.page-figure {
+  margin: 0 auto $spacing-unit;
+  max-width: 600px;
+  text-align: center;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid $brand-color-dark;
+    border-radius: 3px;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    font-size: $small-font-size;
+    font-style: italic;
+    color: $brand-color;
+  }
+}

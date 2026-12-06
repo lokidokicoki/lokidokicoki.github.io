@@ -6,7 +6,7 @@
 <div class="card-grid">
 {%- for race in races -%}
 <article class="card">
-{%- if race.illustration -%}<a href="{{ race.url | relative_url }}"><img class="card-emblem" src="{{ race.illustration | relative_url }}" alt="{{ race.illustration_alt }}" loading="lazy"></a>{%- endif -%}
+{%- if race.illustration -%}<a href="{{ race.url | relative_url }}"><img class="card-plate" src="{{ race.illustration | relative_url }}" alt="{{ race.illustration_alt }}" loading="lazy"></a>{%- endif -%}
 <h3><a href="{{ race.url | relative_url }}">{{ race.title }}</a></h3>
 <p class="card-epithet">{{ race.common_name }}</p>
 <p class="card-summary">{{ race.summary }}</p>

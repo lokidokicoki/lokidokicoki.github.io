@@ -13,6 +13,10 @@ homelands:
   - { name: "Le'She Scrub", url: "/geography/leshe-scrub" }
 peoples:
   - { name: "Sudhz Ur'Ku", note: "of the Le'She Scrub" }
+illustration: /assets/urku-plate.jpg
+illustration_large: /assets/urku-plate-large.jpg
+illustration_medium: /assets/urku-plate-medium.jpg
+illustration_alt: "A tusked Ur'Ku in hide armour and a woven clan sash, with a war axe, from a scholar's illustrated plate"
 ---
 
 > "Ur'Ku are savage humanoids with stooped postures, piggish faces, and
