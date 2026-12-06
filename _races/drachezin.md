@@ -5,11 +5,11 @@ summary: Tall, reptilian humanoids, related to the Drache
 d5e: Dragonborn
 ---
 
-<em>The Drache!zin look very much like Drache standing erect in humanoid form,
-though they lack wings or a tail.</em>
-
-\-- Taken from "The Races of the Spinward Marches" by Scholar Av^urel Lor^kas,
-\-13HE.
+> The Drache!zin look very much like Drache standing erect in humanoid form,
+> though they lack wings or a tail.
+>
+> <cite>Taken from "The Races of the Spinward Marches" by Scholar Av^urel
+> Lor^kas, -13HE.</cite>
 
 The Drachen (or 'Dragons' in Common) were the first race to exist in the world,
 formed by the gods in the early glimmers of creation. Their long lifespans have
