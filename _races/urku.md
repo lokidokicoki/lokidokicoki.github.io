@@ -53,4 +53,4 @@ See [here for deities](/magic-and-religion)
 
 ![Bloodied Claw](/assets/bloodied-claw.png) Bloodied Claw
 
-![Sons of Feh'Kir](/assets/sons-of-fehkir-small.jpg) Sons of Feh'Kir
+![Sons of Feh'Kir](/assets/sons-of-fehkir.png) Sons of Feh'Kir
