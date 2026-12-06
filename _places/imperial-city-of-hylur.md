@@ -38,37 +38,39 @@ Total population: 25,000
 
 ### The Thorns
 
-The Thorns are more built up and crowded, like the East End, lots of small shops
-and open market stalls. A high wall with castellations and prominent gates where
-the roads enter the city.
+The Thorns are built up and crowded: narrow streets of tenements, small shops
+and open market stalls, all ringed by a high castellated wall with prominent
+gates where the roads enter the city.
 
 City guards give you the once over as you enter.
 
-Behind the wall it's very busy, bustling. More people the further in you go.
-Cries from stallholders and shop keepers. Kids running everywhere yelling and
-laughing, playing street games like 'chase the dead rat in the gutter' and other
-such entertainments.
+Behind the wall it's busy and bustling, and the crowds thicken the further in
+you go. Stallholders and shopkeepers cry their wares, and kids run everywhere,
+yelling and laughing, playing street games like 'chase the dead rat in the
+gutter' and other such entertainments.
 
 Above all the din you hear a cry of 'Sossig on a stick, pig in a bun, real meat
-pies!' Fat man, with a tray of mystery delights round his neck. Front is covered
-in grease.
+pies!' It comes from a fat man with a tray of mystery delights hung round his
+neck, his front covered in grease.
 
 ### The Flower
 
-The Flower supports all types of services, based in actual shops.
+In the Flower, trade moves off the street and into proper shops, offering every
+kind of service.
 
 Each inner Hexant of the Flower is separated from the Thorns by a wall. A double
-gate provides access to the Flower. This is situated in a park/common ground
-area. In front of the gates is a statue to the deity the Hexant is aligned with.
+gate provides access to the Flower, set in a park or common ground. In front of
+the gates is a statue to the deity the Hexant is aligned with.
 
-High City Guards (Plate + chain mail, armed with very shiny, very sharp pikes)
-are positioned at the gates.
+High City Guards, in plate and chain mail and armed with very shiny, very sharp
+pikes, stand watch at the gates.
 
 ### The Heart
 
-The Heart has fewer shops, although these are more exclusive (think boutique)
-and provide higher level items. Predominantly administrative functions and
-access to Empress Lyra.
+The Heart has fewer shops, but those it has are small and exclusive, and sell
+the finest goods to be found in the city. The Heart is mostly given over to the
+business of government, and it is here that an audience with Empress Lyra may
+be sought.
 
 ### The Eels
 
@@ -77,7 +79,7 @@ surrounded by docks and markets. The residents are proud to be Eelers.
 
 ## Hexant of Althwinn
 
-- Admin mainly
+- Mainly administration
 - Temple to Althwinn
 
 ## Hexant of Sibelius
@@ -95,7 +97,7 @@ surrounded by docks and markets. The residents are proud to be Eelers.
 
 - Bows/Crossbows
 - Leather/scale armours
-- Trainers in stalking etc
+- Trainers in stalking and fieldcraft
 - Temple to Grayfoot
 
 ## Hexant of KrayVax

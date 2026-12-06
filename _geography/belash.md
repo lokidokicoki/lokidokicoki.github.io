@@ -13,8 +13,8 @@ Be^lash - taken from "A traveller's diary by Grundel Hammerkin"
 
 - History: settled in -3890HE
 - Principal inhabitants: [Silva^tru](/races/truar)
-- rolling green hills and fallow meadows, spring flowers and stands of fruit
-  trees. Imagine Wales when it isn't raining :D
+- Description: rolling green hills and fallow meadows, spring flowers and stands
+  of fruit trees. A soft, green and gentle land, at least when it isn't raining.
 
 ### Location
 

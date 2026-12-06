@@ -13,7 +13,8 @@ The M!tep Desert adapted from "A traveller's diary by Grundel Hammerkin"
 
 - History: settled in ??? HE
 - Inhabitants: [Drache!zin](/races/drachezin) and Drache
-- Description: Morocco/Sahara, scattered oases and Drache!holts (major cities)
+- Description: endless dunes and sun-baked rock, scattered with oases and
+  Drache!holts (major cities)
 - There are few roads in the desert; those that exist link the Drache!holts
   together and provide access to the North and South.
 
