@@ -5,8 +5,9 @@ permalink: /geography/
 ---
 
 <figure class="page-banner">
-<a href="{{ '/assets/world-map-large.jpg' | relative_url }}" title="View the full map"><img src="{{ '/assets/world-map.jpg' | relative_url }}" alt="Hand-drawn map of the world: the Spinward Marches in the west and the Ripwise Lands in the east, divided by the Strandish Ocean and the Zr^nbel Steps, with Islandia and the northern wastes above and Cerulia below"></a>
-<figcaption>The world, from "A traveller's diary by Grundel Hammerkin". Select the map to see it full size.</figcaption>
+<a href="{{ '/assets/world-map-painted-large.jpg' | relative_url }}" title="View the full map"><img src="{{ '/assets/world-map-painted.jpg' | relative_url }}" alt="Painted map of the world: the Spinward Marches in the west and the Ripwise Lands in the east, divided by the Strandish Ocean and the Zr^nbel Steps, with the Northern and South Wastes across the top and bottom and the polar ice of Islandia and Cerulia beyond"></a>
+<figcaption>The known world. Select the map to see it full size, or see
+<a href="{{ '/assets/world-map-large.jpg' | relative_url }}">Grundel Hammerkin's original sketch</a>.</figcaption>
 </figure>
 
 There are two main continents, the Spinward Marches and the Ripwise Lands,
