@@ -63,6 +63,11 @@ Maintenance cost: 7gp
 
 ## The Middle Finger
 
+<figure class="page-figure">
+<img src="{{ '/assets/pub-middle-finger.jpg' | relative_url }}" alt="A cosy thatched village pub with a sign of a hand raising its middle finger, the old Farmer's Arms sign leaning below, a young landlord rolling a barrel and his mother holding a pie, and a memorial plaque to Wallace Manzo by the door">
+<figcaption>The Middle Finger, Carterby: Albert and Hilda Manzo, and the old sign.</figcaption>
+</figure>
+
 - **Formerly:** The Farmer's Arms
 - **Acquired:** 719HE/F16
 - **Location:** [Carterby, Hylur](/geography/hyluria#carterby)
