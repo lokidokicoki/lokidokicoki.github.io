@@ -8,8 +8,13 @@ summary:
   largest city in Hylur.
 region: "Hyluria"
 order: 2
-card_image: /assets/place-allerton.jpg
+card_image: /assets/allerton-city.jpg
 ---
+
+<figure class="page-banner">
+<img src="{{ '/assets/allerton-city.jpg' | relative_url }}" alt="Allerton at golden hour: thick walls with round towers flying blue banners, a walled central fortress among crowded red-roofed wards, wagons on the road to the arched gate, and armoured guards on the battlements">
+<figcaption>Allerton at golden hour, from the hills.</figcaption>
+</figure>
 
 ## Location
 
