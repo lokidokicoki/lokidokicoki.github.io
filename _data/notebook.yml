@@ -1,0 +1,91 @@
+# Grundel Hammerkin's notebook: the hand-drawn maps and plans, grouped.
+# thumb is a toned copy in assets/notebook; full is the original photo,
+# opened on click; page is where the place is written up.
+- group: The World
+  pages:
+    - title: The Known World
+      thumb: /assets/notebook/world.jpg
+      full: /assets/world-map-large.jpg
+      page: /geography/
+      note: Islandia to Cerulia, the Spin to the Rip.
+- group: The Lands
+  pages:
+    - title: Hyluria
+      thumb: /assets/notebook/hyluria.jpg
+      full: /assets/Hylurian-empire.JPG
+      page: /geography/hyluria
+      note: The heart of the Empire, in the bend of the K^ren.
+    - title: Kal^verthian Forest
+      thumb: /assets/notebook/kalverthian-forest.jpg
+      full: /assets/kalverthian-forest.jpg
+      page: /geography/kalverthian-forest
+      note: More trees than a man can count. He tried.
+    - title: Skor'Dash Scrub
+      thumb: /assets/notebook/skordash-scrub.jpg
+      full: /assets/skordash-scrub-region.jpg
+      page: /geography/skordash-scrub
+      note: The seats of the northern Tuuks.
+    - title: Tandive
+      thumb: /assets/notebook/tandive.jpg
+      full: /assets/tandive-full.jpg
+      page: /geography/tandive
+      note: Farmland, and plenty of it.
+    - title: Be^lash
+      thumb: /assets/notebook/belash.jpg
+      full: /assets/belash-region.jpg
+      page: /geography/belash
+      note: Down the coast from the Re'loh Delta.
+    - title: M!tep Desert
+      thumb: /assets/notebook/mtep-desert.jpg
+      full: /assets/mtep-desert-full.jpg
+      page: /geography/mtep-desert
+      note: Sand, holts and the occasional oasis.
+    - title: Le'She Scrub
+      thumb: /assets/notebook/leshe-scrub.jpg
+      full: /assets/leshe-scrub-full-map.jpg
+      page: /geography/leshe-scrub
+      note: Red earth, and places he marked but never explained.
+- group: Cities & Towns
+  pages:
+    - title: The Imperial City of Hylur
+      thumb: /assets/notebook/imperial-city.jpg
+      full: /assets/imperial-city.jpg
+      page: /places/imperial-city-of-hylur
+      note: The city, its wards and the Thorns.
+    - title: The Heart
+      thumb: /assets/notebook/the-heart.jpg
+      full: /assets/imperial-city-detail.jpg
+      page: /places/imperial-city-of-hylur
+      note: The Imperial Citadel and its six Hexants.
+    - title: Allerton
+      thumb: /assets/notebook/allerton.jpg
+      full: /assets/allerton.jpg
+      page: /places/allerton
+      note: Walls within walls, on the road to Gro'let.
+    - title: Fairhaven
+      thumb: /assets/notebook/fairhaven.jpg
+      full: /assets/fairhaven-tandive.jpg
+      page: /geography/tandive#fairhaven
+      note: Northern Tandive, street by street.
+    - title: Milbrook
+      thumb: /assets/notebook/milbrook.jpg
+      full: /assets/milbrook-tandive.JPG
+      page: /geography/tandive#milbrook
+      note: Fields, a few houses, and the road to the M!tep.
+- group: Buildings & Oddments
+  pages:
+    - title: Deorcþeng
+      thumb: /assets/notebook/deorctheng.jpg
+      full: /assets/deorctheng.jpg
+      page: /geography/hyluria#deorceng
+      note: The dark tower over the Ferox valley.
+    - title: The Stiff Finger
+      thumb: /assets/notebook/stiff-finger-plans.jpg
+      full: /assets/the-stiff-finger-part-1.jpg
+      page: /misc/pubs#the-stiff-finger
+      note: Floor plans, cellar to attic.
+    - title: The Stiff Finger's Tariff
+      thumb: /assets/notebook/stiff-finger-tariff.jpg
+      full: /assets/the-stiff-finger-part-2.jpg
+      page: /misc/pubs#tariff
+      note: Prices, and barrel sizes, scribbled on the back.

@@ -5,7 +5,8 @@ permalink: /misc/
 ---
 
 Everything else worth writing down: who's who, what the party owns, how the
-money works, and the rules of the most complicated game in Hyluria.
+money works, Grundel's maps, and the rules of the most complicated game in
+Hyluria.
 
 ## The Party
 

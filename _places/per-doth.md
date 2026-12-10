@@ -4,8 +4,13 @@ title: Per^doth
 summary: The southern capital of Be^lash
 region: "Be^lash"
 order: 1
-card_image: /assets/peridoth-belash.jpg
+card_image: /assets/perdoth.jpg
 ---
+
+<figure class="page-banner">
+<img src="{{ '/assets/perdoth.jpg' | relative_url }}" alt="Per^doth: slender, curving towers and domed bungalows of shimmering olive green, six tall towers circling an open-air meeting ground, citrus-lined boulevards, a library, an open-air theatre and market stalls, with limestone islands out to sea">
+<figcaption>Per^doth in the afternoon sun, the Zr^nbel Steps out to sea.</figcaption>
+</figure>
 
 Elegant towers and low softly shaped bungalows made of an iridescent olive green
 material shimmer in the sunlight. The willowy towers seem to move in the wind

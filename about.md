@@ -45,7 +45,9 @@ everyone else. Meet the characters on [Our Heroes](/misc/our-heroes).
 
 ## Credits
 
-- **Maps** are (badly) hand-drawn by the DM, after long drunken discussions with a certian Grundel Hammerkin.
+- **Maps** are (badly) hand-drawn by the DM, after long drunken discussions
+  with a certain Grundel Hammerkin. They're collected in
+  [Grundel's Notebook](/misc/grundels-notebook).
 - **Pictures** of the races, gods, heroes, folk, banners and places were made
   with AI image generators, from prompts drawn from the campaign's own lore.
 - **Fonts:** [Cinzel](https://github.com/NDISCOVER/Cinzel) and
