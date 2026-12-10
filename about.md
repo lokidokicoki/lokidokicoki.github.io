@@ -35,13 +35,21 @@ fall and R for Reaping. The
 
 ## The Table
 
-<!--
-  DRAFT: add the players (and their characters) here, if you'd like them
-  credited. Session 1 names MJ (Ulunnuh), RW (Chelataur) and JW (Szithluon).
--->
+The heroes are played by a long-suffering group of friends; everyone else is
+played by the DM, Grundel's "scribe". Meet the characters on
+[Our Heroes](/misc/our-heroes).
 
-The heroes are played by a long-suffering group of friends; the DM plays
-everyone else. Meet the characters on [Our Heroes](/misc/our-heroes).
+| Player | Character |
+| ------ | --------- |
+| EP | [Tynluwurm the Iron-Scaled](/misc/our-heroes#tynluwurm-the-iron-scaled) |
+| MJ | [Ulunnuh the Mad](/misc/our-heroes#ulunnuh-the-mad) |
+| JW | [Szithluon](/misc/our-heroes#szithluon) |
+| JG | [Ningri Golith](/misc/our-heroes#ningri-golith) |
+| OP | [Luas](/misc/our-heroes#luas) |
+| CD | [Graxari](/misc/our-heroes#graxari) |
+| T | [OBD](/misc/our-heroes#obd) <span class="fact-note">former party member</span> |
+| SR | [Celasar Syva](/misc/our-heroes#celasar-syva) <span class="fact-note">former party member</span> |
+| RW | [Chelataur](/misc/our-heroes#chelataur) <span class="fact-note">former party member</span> |
 
 ## Credits
 
