@@ -5,6 +5,8 @@ summary: Large desert located in the west of the Spinward Marches
 continent: spin
 order: 7
 card_image: /assets/region-mtep-desert.jpg
+banner_alt: "The M!tep Desert at sunset: Drache!zin travellers and camels resting at an oasis, a half-buried road across the dunes to a walled drache!holt, and a dragon gliding overhead"
+banner_caption: "An oasis on the road to a drache!holt, a dragon on the wing."
 settled: "-4000HE, when the Furistaz separated after their war"
 inhabitants: "[Drache!zin](/races/drachezin) and Drache"
 north: "[Tandive](/geography/tandive) and the [Skor'Dash Scrub](/geography/skordash-scrub)"

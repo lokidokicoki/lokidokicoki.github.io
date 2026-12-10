@@ -5,6 +5,8 @@ summary: Second largest Urman country
 continent: spin
 order: 4
 card_image: /assets/region-tandive.jpg
+banner_alt: "Tandive in late summer: a water mill and thatched farm, carts bringing in the harvest, and a market town with docks on the river"
+banner_caption: "Harvest time in Tandive, the bread basket of the Spin."
 settled: "-434HE. Fought for independence from the Hylurian Empire from 200HE, becoming a satellite state of the Empire in 212HE"
 inhabitants: "[Urman](/races/urman)"
 north: "[Kal^verthian Forest](/geography/kalverthian-forest)"

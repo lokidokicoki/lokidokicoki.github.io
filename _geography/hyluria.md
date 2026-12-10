@@ -5,6 +5,8 @@ summary: Central country, home of the Imperial City of Hylur
 continent: spin
 order: 5
 card_image: /assets/region-hyluria.jpg
+banner_alt: "Hyluria on a summer morning: farmland and standing stones, a stage coach on the road past a village and windmill, and the walled Imperial City in the bend of the K^ren"
+banner_caption: "The heartland of the Empire, with Hylur in the bend of the K^ren."
 settled: "By the Urman after their arrival in -505HE. The Hylurian Empire was founded in 0HE"
 inhabitants: "[Urman](/races/urman)"
 north: "The [Kal^verthian Forest](/geography/kalverthian-forest)"

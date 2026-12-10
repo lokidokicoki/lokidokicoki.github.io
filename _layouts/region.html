@@ -4,8 +4,15 @@ layout: page
 {%- comment -%}
   Region pages: a fact panel (settled, inhabitants, and a compass of
   neighbours) from front matter, then the page's own text. Front-matter
-  values are Markdown, so they can hold links.
+  values are Markdown, so they can hold links. A page with banner_alt shows
+  its card_image as a painted banner first.
 {%- endcomment -%}
+{%- if page.banner_alt -%}
+<figure class="page-banner">
+<img src="{{ page.card_image | relative_url }}" alt="{{ page.banner_alt }}">
+{%- if page.banner_caption -%}<figcaption>{{ page.banner_caption }}</figcaption>{%- endif -%}
+</figure>
+{%- endif -%}
 <aside class="fact-panel region-panel">
 <dl>
 {%- if page.settled -%}<dt>Settled</dt><dd>{{ page.settled | markdownify | remove: "<p>" | remove: "</p>" }}</dd>{%- endif -%}
