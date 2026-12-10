@@ -5,6 +5,8 @@ summary: West coast country, inhabited by the Ur'Ku and Khob'Linn
 continent: spin
 order: 3
 card_image: /assets/region-skordash-scrub.jpg
+banner_alt: "The Skor'Dash Scrub: Ur'Ku riders on wolves crossing the heath, a palisaded stronghold flying the banners of the Whispering Eye and the Razor Fang, goblin huts, and longboats on a stormy coast"
+banner_caption: "Wolf riders before a Tuuk'Grav, on the wild west coast."
 settled: "-4000HE, when the Furistaz separated after their war"
 inhabitants: "[Ur'Ku](/races/urku) and [Khob'Linn](/races/khoblinn)"
 north: "The [Kal^verthian Forest](/geography/kalverthian-forest)"

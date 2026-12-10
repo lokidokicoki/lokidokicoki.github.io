@@ -5,6 +5,8 @@ summary: East coast country, inhabited by the ^Truar
 continent: spin
 order: 6
 card_image: /assets/region-belash.jpg
+banner_alt: "Be^lash after spring rain: an elf minstrel among blossoming orchards, olive-green towers on both banks of the K^ren joined by a bridge, the delta beyond, and the Razorback mountains under a rainbow"
+banner_caption: "Be^lash in spring, the Razorback to the south."
 settled: "-3890HE"
 inhabitants: "[Silva^tru](/races/truar)"
 north: "A dense deciduous wood leading into the [Kal^verthian Forest](/geography/kalverthian-forest)"
