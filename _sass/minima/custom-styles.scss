@@ -435,6 +435,21 @@ blockquote {
   color: $site-title-color;
 }
 
+// An arc's picture strip, above its title in the chronicle.
+.arc-cover {
+  display: block;
+  width: 100%;
+  height: 120px;
+  margin-top: $spacing-unit;
+  object-fit: cover;
+  border: 1px solid $brand-color-dark;
+  border-radius: 4px;
+
+  + .arc-title {
+    margin-top: 10px;
+  }
+}
+
 .arc-sessions {
   list-style: none;
   margin: 0;

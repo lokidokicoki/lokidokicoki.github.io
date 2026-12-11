@@ -1,6 +1,7 @@
 {%- comment -%}
   Every session, grouped by the story arcs in _data/arcs.yml. Sessions not
-  yet in an arc are listed first, under "Latest".
+  yet in an arc are listed first, under "Latest". An arc with a cover gets
+  a picture strip above its title.
 {%- endcomment -%}
 {%- assign listed = "|" -%}
 {%- for arc in site.data.arcs -%}{%- for n in arc.sessions -%}
@@ -20,6 +21,7 @@
 </ol>
 {%- endif -%}
 {%- for arc in site.data.arcs -%}
+{%- if arc.cover -%}<img class="arc-cover" src="{{ arc.cover | relative_url }}" alt="" loading="lazy"{% if arc.cover_position %} style="object-position: {{ arc.cover_position }}"{% endif %}>{%- endif -%}
 <h3 class="arc-title">{{ arc.name }}</h3>
 <ol class="arc-sessions">
 {%- for n in arc.sessions -%}
