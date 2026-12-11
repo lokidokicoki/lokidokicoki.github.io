@@ -20,6 +20,8 @@
 - name: Life in the City
   sessions: [11, 12]
 - name: The Flowering Gala
+  cover: /assets/flowering-gala.jpg
+  cover_position: "50% 30%"
   sessions: [13, 14, 15]
 - name: A Pub of Their Own
   cover: /assets/misc-pubs.jpg
