@@ -18,6 +18,8 @@
   cover_position: "50% 6%"
   sessions: [6, 7, 8, 9, 10]
 - name: Life in the City
+  cover: /assets/prince-of-ochre.jpg
+  cover_position: "50% 30%"
   sessions: [11, 12]
 - name: The Flowering Gala
   cover: /assets/flowering-gala.jpg
@@ -28,6 +30,8 @@
   cover_position: "50% 35%"
   sessions: [16]
 - name: Missing Symbols and Dead Priests
+  cover: /assets/missing-symbols.jpg
+  cover_position: "50% 35%"
   sessions: [17, 18, 19]
 - name: The Carterby Bandits
   cover: /assets/pub-middle-finger.jpg
