@@ -7,6 +7,8 @@
   cover: /assets/region-tandive.jpg
   sessions: [1]
 - name: The Shattered Heart
+  cover: /assets/shattered-heart.jpg
+  cover_position: "50% 55%"
   sessions: [2, 3]
 - name: To the Big City
   cover: /assets/hylur.jpg

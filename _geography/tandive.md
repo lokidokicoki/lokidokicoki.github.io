@@ -59,6 +59,22 @@ Stage coach stop south of Fairhaven
 - 3 farms
 - Small number of houses
 
+#### The Shrine of the Shattered Heart
+
+Strange chanting and lights from a cave due south of the village led our heroes
+to a hidden door, and beyond it a cult shrine of black stone passages, traps
+and robing rooms. At its heart is a long, pillared hall with the Mark of Zarg
+set into the floor and an altar before a vast tapestry
+([Session 2](/session/2018/03/03/session-2.html),
+[Session 3](/session/2018/03/28/session-3.html)). Grundel's map of the place is
+in [his notebook](/misc/grundels-notebook#buildings-oddments), a little the
+worse for wear.
+
+<figure class="page-figure">
+<img src="{{ '/assets/shattered-heart.jpg' | relative_url }}" alt="The hall of the Shrine of the Shattered Heart: black pillars, braziers and red Zarg banners, the Mark of Zarg inlaid in red on the floor, hooded cultists at an altar before a tapestry of a horned figure over a burning city, and the party entering in the foreground">
+<figcaption>The hall of the Shrine of the Shattered Heart, and some unwelcome visitors.</figcaption>
+</figure>
+
 ### Fleet
 
 A river lock with a boat house for repairs
