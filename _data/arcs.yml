@@ -29,6 +29,8 @@
   cover: /assets/pub-middle-finger.jpg
   sessions: [20, 21, 22]
 - name: Grakklewood and the Museum Heist
+  cover: /assets/grakklewood-painted.jpg
+  cover_position: "50% 40%"
   sessions: [23, 24, 25]
 - name: Into the M!tep Desert
   cover: /assets/region-mtep-desert.jpg

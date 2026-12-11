@@ -73,3 +73,17 @@ A dark fore-boding tower up high on the western edge of the Ferox valley.
 <figcaption>Deorcþeng, clawing at the sky like a broken tooth. After
 <a href="{{ '/misc/grundels-notebook#buildings-oddments' | relative_url }}">Grundel's sketch</a>.</figcaption>
 </figure>
+
+### Grakklewood
+A haunted wood within easy reach of the Imperial City, where spring never quite
+arrives. A cracked stone path winds between twisted, half-dead trees to an
+ancient tomb, and the wood is far from empty: skeletons, walking trees, floating
+skulls and zombies. Ulunnuh died here, briefly, and the party returned to find
+the Triptych behind the tomb
+([Session 23](/session/2020/11/07/session-23.html),
+[Session 24](/session/2020/11/21/session-24.html)).
+
+<figure class="page-figure">
+<img src="{{ '/assets/grakklewood-painted.jpg' | relative_url }}" alt="Grakklewood at dusk: a cracked stone path winding through twisted, rust-leaved trees with faces in their bark, past leaning standing stones, to a vine-swallowed tomb lit by pale green braziers, with skeletons rising, glowing skulls in the mist, and a party of adventurers at the start of the path">
+<figcaption>The path through Grakklewood, and the things that walk it.</figcaption>
+</figure>
