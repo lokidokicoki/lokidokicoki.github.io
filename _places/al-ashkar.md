@@ -87,6 +87,12 @@ When the party arrived, the board outside the Jolly Sea-pig read:
 
 ## Al-nab-al-aswad
 
+<figure class="page-figure page-figure-small">
+<a href="{{ '/assets/al-nab-al-aswad-painted.jpg' | relative_url }}" title="View full size"><img src="{{ '/assets/al-nab-al-aswad-painted.jpg' | relative_url }}" alt="Inside the Black Tooth: a dark sea cave lit by glowing blue-green growths on the roof and lamps on posts, four slimy jetties and a black-sailed ship on oily black water, and timber buildings on a raised rock platform, after Grundel's sketch"></a>
+<figcaption>Inside the Black Tooth, after
+<a href="{{ '/misc/grundels-notebook#buildings-oddments' | relative_url }}">Grundel's sketch</a>.</figcaption>
+</figure>
+
 The island out in the bay, the Black Tooth, is a crag of black volcanic rock.
 The pirates of the black sails sail from it. Past it lurks
 [Teeth Under Waves](/misc/dramatis-personae#teeth-under-waves), the dragon
