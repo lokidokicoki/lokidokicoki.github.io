@@ -81,4 +81,11 @@ here….
 
 ### Kh!za!dum
 
-An ancient Drache temple, a dark and foreboding place.
+<figure class="page-figure">
+<img src="{{ '/assets/khzadum-painted.jpg' | relative_url }}" alt="Kh!za!dum: a black stepped pyramid in the desert, reached by an avenue of broken sandstone pillars between weathered sphinxes, with dragons carved over its dark doorway and a party of adventurers with horses looking on">
+<figcaption>Kh!za!dum, at the end of its avenue of fallen pillars.</figcaption>
+</figure>
+
+An ancient Drache temple, a dark and foreboding place: a black stepped pyramid
+in the deep desert, guarded by sphinxes that have seen better days. Our heroes
+explored it in [sessions 29 to 31](/session/2023/05/14/session-29.html).
