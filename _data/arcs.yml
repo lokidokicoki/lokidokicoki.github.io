@@ -1,31 +1,44 @@
 # Story arcs for the Chronicle on the home page, in story order.
 # Sessions are numbered as in the post filenames (…-session-N.md).
 # A session not listed here still appears, under "Latest".
+# cover (optional) is a picture shown as a strip above the arc;
+# cover_position moves the crop (CSS object-position, e.g. "50% 20%").
 - name: "And so it begins…"
+  cover: /assets/region-tandive.jpg
   sessions: [1]
 - name: The Shattered Heart
   sessions: [2, 3]
 - name: To the Big City
+  cover: /assets/hylur.jpg
   sessions: [4, 5]
 - name: Deorcþeng
+  cover: /assets/deorctheng-painted.jpg
+  cover_position: "50% 6%"
   sessions: [6, 7, 8, 9, 10]
 - name: Life in the City
   sessions: [11, 12]
 - name: The Flowering Gala
   sessions: [13, 14, 15]
 - name: A Pub of Their Own
+  cover: /assets/misc-pubs.jpg
+  cover_position: "50% 35%"
   sessions: [16]
 - name: Missing Symbols and Dead Priests
   sessions: [17, 18, 19]
 - name: The Carterby Bandits
+  cover: /assets/pub-middle-finger.jpg
   sessions: [20, 21, 22]
 - name: Grakklewood and the Museum Heist
   sessions: [23, 24, 25]
 - name: Into the M!tep Desert
+  cover: /assets/region-mtep-desert.jpg
   sessions: [26, 27, 28]
 - name: Kh!za!dum
   sessions: [29, 30, 31]
 - name: Life on an Ocean Wave
+  cover: /assets/pub-teeth.jpg
   sessions: [32, 33, 34]
 - name: The Dread Isle
+  cover: /assets/al-nab-al-aswad-painted.jpg
+  cover_position: "50% 45%"
   sessions: [35]

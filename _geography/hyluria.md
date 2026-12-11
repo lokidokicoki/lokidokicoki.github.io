@@ -68,4 +68,8 @@ Ancient Druidic practices occurred here amongst a cluster of standing stones.
 ### Deorcþeng
 A dark fore-boding tower up high on the western edge of the Ferox valley.
 
-![Deorctheng](/assets/deorctheng.jpg)
+<figure class="page-figure page-figure-small">
+<a href="{{ '/assets/deorctheng-painted.jpg' | relative_url }}" title="View full size"><img src="{{ '/assets/deorctheng-painted.jpg' | relative_url }}" alt="Deorcþeng: a tall, tapering tower of black stone blocks with purple stained-glass windows, a purple glass dome inside jagged black points, and a gold band below the dome, rising from an autumn clearing as a small party of adventurers looks on"></a>
+<figcaption>Deorcþeng, clawing at the sky like a broken tooth. After
+<a href="{{ '/misc/grundels-notebook#buildings-oddments' | relative_url }}">Grundel's sketch</a>.</figcaption>
+</figure>
