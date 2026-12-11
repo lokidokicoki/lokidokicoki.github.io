@@ -34,6 +34,8 @@
   cover: /assets/region-mtep-desert.jpg
   sessions: [26, 27, 28]
 - name: Kh!za!dum
+  cover: /assets/khzadum-painted.jpg
+  cover_position: "50% 30%"
   sessions: [29, 30, 31]
 - name: Life on an Ocean Wave
   cover: /assets/pub-teeth.jpg
