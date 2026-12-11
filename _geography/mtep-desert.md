@@ -59,6 +59,13 @@ There are few roads in the desert; those that exist link the Drache!holts togeth
 
 [More info](/places/shdan)
 
+### Al-Ashkar
+
+- A small fishing port on the coast, south-west of Kh!za!dum
+- Home of the Fish Finger
+
+[More info](/places/al-ashkar)
+
 ## Features
 
 ### Oases
