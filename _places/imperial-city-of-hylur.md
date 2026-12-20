@@ -117,6 +117,13 @@ surrounded by docks and markets. The residents are proud to be Eelers.
 - Trainers in all martial arts
 - Temple to KrayVax
 
+## Notable places
+
+- [The Cassalanter Villa](/places/cassalanter-villa), where the Flowering Gala
+  opened, and went badly wrong
+- The City of the Dead, the great graveyard in the south of the city: a country
+  park by day, and something else by night
+
 ## Map
 
 The Imperial City of Hylur taken from "A traveller's diary by Grundel Hammerkin"
