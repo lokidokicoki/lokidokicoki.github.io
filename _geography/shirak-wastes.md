@@ -5,6 +5,8 @@ summary: Northern tundra and mountains
 continent: spin
 order: 1
 card_image: /assets/region-shirak-wastes.jpg
+banner_alt: "Snowbound tundra below icy mountains, crossed by a colossal black wall, and in it the great dark doors of the Obsidanes Gata, with a band of fur-clad dwarves trudging toward them"
+banner_caption: "The Obsidanes Gata, the Black Gate into the Shirak Wastes."
 settled: "-4000HE"
 inhabitants: "[Nordzwergar](/races/zwergar)"
 north: "[Islandia](/geography/islandia)"
