@@ -53,4 +53,4 @@
 - name: The Dread Isle
   cover: /assets/al-nab-al-aswad-painted.jpg
   cover_position: "50% 45%"
-  sessions: [35]
+  sessions: [35, 36]
