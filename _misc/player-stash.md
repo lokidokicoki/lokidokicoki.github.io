@@ -14,23 +14,63 @@ card_image: /assets/misc-stash.jpg
 
 ## Money
 
+- platinum: 42
+- gold: 2,770
 - electrum: 34
-- platinum: 2
-- gems: 50
-- gold: 1070
-- silver: 273
-- copper: 2
+- silver: 10,273
+- copper: 702
+
+## Gems
+
+- 10 gems worth 100 gp each, from Al-nab-al-aswad
+- 7 brown jasper gems (worth more than 10 gp, less than 100 gp)
+- 50 gems worth 10 gp each
 
 ## Potions
 
-- potion of gaseous form
+- Potion of Gaseous Form
+- 3 × Potion of Climbing
+- Potion of Giant Strength (the orange one)
+- Potion of Speed (the mercury one)
 
-## Weapons
+## Scrolls
+
+- Light (cantrip)
+- Shadow Blade (2nd)
+- Enlarge/Reduce (2nd)
+- Misty Step (2nd)
+- Wall of Sand (3rd)
+- Immolation (5th)
+- Create Undead (6th)
+- 2 × unreadable
+
+## Recipes
+
+- Oil of Sharpness
+- Potion of Healing
 
 ## Clothing
 
+- Cloak of the Manta Ray
+- Cap of Water Breathing
+- Velvet mask
+
+## Ship's stores
+
+- 15 shots of barut (bang dust), in wooden casks
+- 14 lb of stone cannon balls
+
 ## Stuff
 
+- Bag of Holding, with one flaming skull inside, which does as it's told
+- Lantern of Revealing
+- Sovereign Glue (2 oz)
+- 4 bronze dragon eggs, from Kh!za!dum
+- 3 dragon turtle eggs, from Al-nab-al-aswad
+- Exhibit B, the damaged manuscript and map from the temple under Hylur
+- Sealed documents from the Empress for the Reeve of Brinn (still undelivered)
 - 2 bronze crowns
 - 1 box of animal figurines
-- 7x brown jasper gems (worth > 10gp and < 100gp)
+- Winged skeleton statuette
+- Soap dish and mirror set
+- 1 weed
