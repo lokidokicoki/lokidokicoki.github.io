@@ -1,6 +1,57 @@
 # Dramatis personae, grouped. portrait (card) and portrait_large (opened on
 # click) are optional; without a portrait the card shows the initial.
 # first_met is a session number.
+- group: In Tandive
+  people:
+    - name: Ames Warne
+      portrait: /assets/npc-ames.jpg
+      portrait_large: /assets/npc-ames-large.jpg
+      role: Landlord of the Wyvern's Head
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The Wyvern's Head, Fairhaven", url: /geography/tandive#fairhaven }
+      notes: The amiable landlord who set the heroes on their very first job, clearing the rats (of ever-increasing size) out of his cellar. He paid them, and promised them a room whenever they need one.
+      first_met: 1
+    - name: Rewill Fordaye
+      portrait: /assets/npc-rewill.jpg
+      portrait_large: /assets/npc-rewill-large.jpg
+      role: Priest of Rakshi
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The Temple of Rakshi, Fairhaven", url: /geography/tandive#fairhaven }
+      notes: He showed the heroes round his temple and asked them to deal with the interred who refused to lie down. He was shocked by the Mark of Zarg in his crypt, and more shocked still by his own helper.
+      first_met: 1
+    - name: Hamath Pare
+      portrait: /assets/npc-hamath.jpg
+      portrait_large: /assets/npc-hamath-large.jpg
+      role: "Rewill Fordaye's helper (deceased)"
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The Temple of Rakshi, Fairhaven", url: /geography/tandive#fairhaven }
+      notes: "When the heroes brought the priest down to see the symbol in the crypt, Hamath began chanting and cursing them, and died for it. He carried a pamphlet in an unknown tongue: \"He will rise again\", and a Mark of Zarg. The heroes' first cultist."
+      first_met: 2
+    - name: Reeve Aelweard Wuffa
+      portrait: /assets/npc-wuffa.jpg
+      portrait_large: /assets/npc-wuffa-large.jpg
+      role: Reeve of Fairhaven
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The Town Hall, Fairhaven", url: /geography/tandive#fairhaven }
+      notes: He sent the heroes south to look into strange goings-on near Milbrook, and had a package that needed couriering to the Imperial City.
+      first_met: 2
+    - name: Huw
+      portrait: /assets/npc-huw.jpg
+      portrait_large: /assets/npc-huw-large.jpg
+      role: Sheep farmer
+      race: { name: Urman, url: /races/urman }
+      where: { name: "His farm, south of Fairhaven", url: /geography/tandive#fairhaven }
+      notes: "\"Them buggers ave bin worrying moi sheeps!\" The heroes saw off two waves of wolves for him, and Chelataur went home with five and a half wolf skins."
+      first_met: 2
+    - name: Gyron Wiest
+      portrait: /assets/npc-gyron.jpg
+      portrait_large: /assets/npc-gyron-large.jpg
+      role: "Headman of Milbrook, landlord of the Farmer's Arms"
+      race: { name: Urman, url: /races/urman }
+      where: { name: "The Farmer's Arms, Milbrook", url: /geography/tandive#milbrook }
+      notes: He told the heroes about the strange chanting and lights from a cave south of the village, which turned out to be the Shrine of the Shattered Heart, and thanked them warmly afterwards. He welcomed them back years later.
+      first_met: 2
+
 - group: The Imperial Court
   people:
     - name: Empress Lyra of Hyluria
@@ -101,6 +152,37 @@
       where: { name: "The Blue Boar, Aj!daha", url: /places/ajdaha }
       notes: A gruff veteran warrior who offered to guide the heroes to Kh!za!dum, for a price. They declined.
       first_met: 29
+    - name: Regina Quirrn
+      portrait: /assets/npc-regina.jpg
+      portrait_large: /assets/npc-regina-large.jpg
+      role: Guardian of Under Inoya
+      race: { name: Giant spider }
+      where: { name: "Beneath Inoya Tower (Deorcþeng)", url: /geography/hyluria#deorceng }
+      notes: The last of three giant spiders beneath the tower. Szithluon charmed her and talked her round, and when the heroes claimed the tower she stayed below as its guardian, refusing to move upstairs.
+      first_met: 8
+    - name: "Rho!gar Kala!szan"
+      portrait: /assets/npc-rhogar.jpg
+      portrait_large: /assets/npc-rhogar-large.jpg
+      role: "Head of the Kala!szan clan"
+      race: { name: "Black Drache!zin", url: /races/drachezin }
+      where: { name: "The Kala!szan lair, by Gr!pen Moor", url: /places/tszkany }
+      notes: "A young, well-built black Drache!zin, back to claim his inheritance, who thought the family curse was \"all bollocks\". The heroes kept him alive, though he was very annoyed when Ningri tried to reanimate Deagh."
+      first_met: 27
+    - name: Drayce
+      portrait: /assets/npc-drayce.jpg
+      portrait_large: /assets/npc-drayce-large.jpg
+      role: "Housekeeper of the Kala!szan lair"
+      race: { name: "Red Drache!zin", url: /races/drachezin }
+      where: { name: "The Kala!szan lair, by Gr!pen Moor", url: /places/tszkany }
+      notes: "A young red Drache!zin who admitted to helping poor Deagh, and to lending him one of Rho!gar's coats."
+      first_met: 27
+    - name: Vallath
+      portrait: /assets/npc-vallath.jpg
+      portrait_large: /assets/npc-vallath-large.jpg
+      role: "Summoner of the Skalikas (deceased)"
+      where: { name: "Gr!pen Moor", url: /geography/mtep-desert#grpen-moor }
+      notes: "A neighbour on the moor who was hard to pin down: fighter, ranger, or maybe mage? In his house, Ulunnuh found a painting of a sad woman initialled \"L.B.\" and scrolls of trans-planar invocation. He had summoned the Skalikas to take revenge on Rho!gar's clan, and died when the heroes found him out."
+      first_met: 27
 
 - group: At Sea
   people:
