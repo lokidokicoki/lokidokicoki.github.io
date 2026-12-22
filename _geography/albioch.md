@@ -5,6 +5,8 @@ summary: A cold, wet island far to the west, across the Bli'Karur Ocean
 continent: other
 order: 3
 card_image: /assets/region-albioch.jpg
+banner_alt: "A rain-lashed rocky shore below grim stone houses and a stark, windowless temple on a hill, where hooded figures in drab robes haul a boat up the shingle"
+banner_caption: "Albioch: cold, wet and miserable, just as Grundel said."
 inhabitants: "Unknown, though some say the Urman came from here"
 east: "The Bli'Karur Ocean, and beyond it the [Skor'Dash Scrub](/geography/skordash-scrub) and the [M!tep Desert](/geography/mtep-desert)"
 north: "The Northern Wastes"

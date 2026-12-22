@@ -37,6 +37,6 @@ They still travel the world, enclaves exist in most of the larger cities and
 towns throughout Hylur.
 
 <figure class="page-figure">
-<img src="{{ '/assets/peridoth-belash.jpg' | relative_url }}" alt="The towers and tree-houses of Per^doth">
+<img src="{{ '/assets/perdoth.jpg' | relative_url }}" alt="Per^doth: slender, curving towers and domed bungalows of shimmering olive green among citrus-lined boulevards, with limestone islands out to sea">
 <figcaption><a href="{{ '/places/per-doth' | relative_url }}">Per^doth</a>, the southern capital of Be^lash.</figcaption>
 </figure>

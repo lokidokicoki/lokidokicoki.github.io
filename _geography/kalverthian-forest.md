@@ -5,6 +5,8 @@ summary: Dense forest spanning the northern Spinward Marches
 continent: spin
 order: 2
 card_image: /assets/region-kalverthian-forest.jpg
+banner_alt: "The Kal^verthian Forest: elven tree houses and rope bridges in giant trees, a ring of stone pillars in a clearing, a lake, dark conifers to the north and a colossal oak"
+banner_caption: "Tree houses in the southern forest, Qi^cus rising beyond."
 settled: "-4000HE, when the Furistaz separated after their war"
 inhabitants: "[Drya^tru](/races/truar)"
 north: "The [Shirak Wastes](/geography/shirak-wastes)"

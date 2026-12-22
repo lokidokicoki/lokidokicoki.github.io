@@ -5,6 +5,8 @@ summary: Large desert located in the west of the Spinward Marches
 continent: spin
 order: 7
 card_image: /assets/region-mtep-desert.jpg
+banner_alt: "The M!tep Desert at sunset: Drache!zin travellers and camels resting at an oasis, a half-buried road across the dunes to a walled drache!holt, and a dragon gliding overhead"
+banner_caption: "An oasis on the road to a drache!holt, a dragon on the wing."
 settled: "-4000HE, when the Furistaz separated after their war"
 inhabitants: "[Drache!zin](/races/drachezin) and Drache"
 north: "[Tandive](/geography/tandive) and the [Skor'Dash Scrub](/geography/skordash-scrub)"
@@ -57,6 +59,13 @@ There are few roads in the desert; those that exist link the Drache!holts togeth
 
 [More info](/places/shdan)
 
+### Al-Ashkar
+
+- A small fishing port on the coast, south-west of Kh!za!dum
+- Home of the Fish Finger
+
+[More info](/places/al-ashkar)
+
 ## Features
 
 ### Oases
@@ -72,4 +81,11 @@ here….
 
 ### Kh!za!dum
 
-An ancient Drache temple, a dark and foreboding place.
+<figure class="page-figure">
+<img src="{{ '/assets/khzadum-painted.jpg' | relative_url }}" alt="Kh!za!dum: a black stepped pyramid in the desert, reached by an avenue of broken sandstone pillars between weathered sphinxes, with dragons carved over its dark doorway and a party of adventurers with horses looking on">
+<figcaption>Kh!za!dum, at the end of its avenue of fallen pillars.</figcaption>
+</figure>
+
+An ancient Drache temple, a dark and foreboding place: a black stepped pyramid
+in the deep desert, guarded by sphinxes that have seen better days. Our heroes
+explored it in [sessions 29 to 31](/session/2023/05/14/session-29.html).

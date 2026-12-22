@@ -107,9 +107,11 @@ Maintenance cost: 3gp
   [Captain Nyrax Vulkath](/misc/dramatis-personae#captain-nyrax-vulkath), who
   gave up the whole tavern after his encounter with a dragon turtle
 - **Renamed:** 719HE/J27
-- **Location:** the port of Al-Ashkar
+- **Location:** the port of [Al-Ashkar](/places/al-ashkar), on the edge of the
+  M!tep Desert
 - **Regular:** Nyrax himself, propping up the bar and squeaking whenever a glass
   of water is put in front of him.
+
 
 ## The Teeth
 

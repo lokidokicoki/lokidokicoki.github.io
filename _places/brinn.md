@@ -2,10 +2,16 @@
 layout: page
 title: Brinn
 summary:
-  Stage coach stop  between Imperial City and the twin towns of Sim^ran & Li^rn.
+  Stage coach stop between Imperial City and the twin towns of Sim^ran & Li^rn.
 region: "Hyluria"
 order: 3
+card_image: /assets/brinn.jpg
 ---
+
+<figure class="page-banner">
+<img src="{{ '/assets/brinn.jpg' | relative_url }}" alt="Brinn's busy market square: stalls of elves, orcs and humans, a stage coach outside the Travellers Rest, a grey-stone temple, a town hall bell tower and a dwarf's forge, with farmland beyond">
+<figcaption>Market day in Brinn, on the road between Hylur and Be^lash.</figcaption>
+</figure>
 
 ## Location
 

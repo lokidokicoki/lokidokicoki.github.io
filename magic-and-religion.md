@@ -55,5 +55,5 @@ Gr!pen Moor in the [M!tep Desert](/geography/mtep-desert), the Shadowfall,
 nothing magical works at all.
 
 And then there is the magic of Zarg: the Mark of Zarg, the Zargassian script,
-and relics such as the pieces of the Grithryx, which the cultists seem
-desperate to gather.
+and relics such as the pieces of the [Grithryx](/misc/the-grithryx), which the
+cultists seem desperate to gather.

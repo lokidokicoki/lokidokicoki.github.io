@@ -1,0 +1,17 @@
+{%- comment -%}
+  Grundel Hammerkin's notebook: the hand-drawn maps from _data/notebook.yml,
+  shown whole as toned pages. The picture opens the original photo; the
+  title links to the place's page.
+  Output is kept free of blank lines so Markdown passes it through as HTML.
+{%- endcomment -%}
+{%- for g in site.data.notebook -%}
+<h2 id="{{ g.group | slugify }}">{{ g.group }}</h2>
+<div class="notebook-grid">
+{%- for p in g.pages -%}
+<figure class="notebook-page">
+<a href="{{ p.full | relative_url }}" title="View the original"><img src="{{ p.thumb | relative_url }}" alt="Hand-drawn sketch: {{ p.title }}" loading="lazy"></a>
+<figcaption><a href="{{ p.page | relative_url }}">{{ p.title }}</a><span class="fact-note">{{ p.note }}</span></figcaption>
+</figure>
+{%- endfor -%}
+</div>
+{%- endfor -%}

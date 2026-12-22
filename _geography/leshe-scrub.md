@@ -5,6 +5,8 @@ summary: Eastern equatorial country
 continent: spin
 order: 8
 card_image: /assets/region-leshe-scrub.jpg
+banner_alt: "The Le'She Scrub: Sudhz Ur'Ku traders with an ox cart outside a whitewashed harbour town flying the banners of the Voice of the Storm and the Scorching Sun, market stalls, ships in the harbour and red hills beyond"
+banner_caption: "Market day outside a harbour Tuuk'Grav on the Le'She coast."
 settled: "-4000HE, when the Furistaz separated after their war"
 inhabitants: "[Sudhz Ur'Ku](/races/urku)"
 north: "[Be^lash](/geography/belash)"
